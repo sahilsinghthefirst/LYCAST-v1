@@ -1,0 +1,701 @@
+{
+  "stage": "V5-E1",
+  "n_regions": 32,
+  "seed": 202651,
+  "basis_rules": [
+    "bcm_prod",
+    "bcm_recv",
+    "bcm_send",
+    "het_norm",
+    "local_gain"
+  ],
+  "tau_theta_grid": [
+    7.0,
+    14.0,
+    28.0,
+    56.0
+  ],
+  "n_bootstrap": 1000,
+  "elapsed_sec": 337.0,
+  "cases": [
+    {
+      "case_id": "v5_case_01",
+      "description": "Single rule: associative BCM product (tau=14d)",
+      "true_label": "bcm_prod",
+      "true_tau_theta": 14.0,
+      "true_weights": {
+        "bcm_prod": 1.0,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.0,
+        "het_norm": 0.0,
+        "local_gain": 0.0
+      },
+      "joint_predicted_label": "bcm_prod",
+      "joint_status": "identified",
+      "joint_exact_match": true,
+      "joint_extra_fp_rules": [],
+      "joint_best_tau_theta": 14.0,
+      "joint_tau_exact": true,
+      "joint_tau_within_octave": true,
+      "joint_tau_bootstrap_ci_95": [
+        7.0,
+        28.0
+      ],
+      "joint_weights": {
+        "bcm_prod": 1.0566,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.0,
+        "het_norm": 0.0,
+        "local_gain": 0.0
+      },
+      "joint_weight_mae": 0.0113,
+      "joint_projected_noise_var": 6.8351,
+      "joint_delta_bic_vs_null": 786.154,
+      "joint_delta_bic_vs_runner_up": 9.106,
+      "joint_runner_up": "bcm_prod+bcm_send",
+      "joint_min_pair_sep": 3.47,
+      "joint_worst_pair": "bcm_prod_vs_bcm_send",
+      "joint_bootstrap_ci_95": {
+        "bcm_prod": [
+          0.6267,
+          1.0355
+        ],
+        "bcm_recv": [
+          0.0,
+          0.3899
+        ],
+        "bcm_send": [
+          0.2719,
+          0.7836
+        ],
+        "het_norm": [
+          0.0,
+          0.2836
+        ],
+        "local_gain": [
+          0.0,
+          0.0171
+        ]
+      },
+      "cast_only_predicted_label": "bcm_prod",
+      "cast_only_exact_match": true
+    },
+    {
+      "case_id": "v5_case_02",
+      "description": "Single rule: postsynaptic BCM receiving (tau=28d)",
+      "true_label": "bcm_recv",
+      "true_tau_theta": 28.0,
+      "true_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 1.0,
+        "bcm_send": 0.0,
+        "het_norm": 0.0,
+        "local_gain": 0.0
+      },
+      "joint_predicted_label": "bcm_recv",
+      "joint_status": "identified",
+      "joint_exact_match": true,
+      "joint_extra_fp_rules": [],
+      "joint_best_tau_theta": 28.0,
+      "joint_tau_exact": true,
+      "joint_tau_within_octave": true,
+      "joint_tau_bootstrap_ci_95": [
+        14.0,
+        56.0
+      ],
+      "joint_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.8286,
+        "bcm_send": 0.0,
+        "het_norm": 0.0,
+        "local_gain": 0.0
+      },
+      "joint_weight_mae": 0.0343,
+      "joint_projected_noise_var": 5.6395,
+      "joint_delta_bic_vs_null": 89.475,
+      "joint_delta_bic_vs_runner_up": 31.083,
+      "joint_runner_up": "bcm_send",
+      "joint_min_pair_sep": 4.638,
+      "joint_worst_pair": "bcm_prod_vs_bcm_send",
+      "joint_bootstrap_ci_95": {
+        "bcm_prod": [
+          0.0,
+          0.0
+        ],
+        "bcm_recv": [
+          0.6705,
+          1.3088
+        ],
+        "bcm_send": [
+          0.0,
+          0.0
+        ],
+        "het_norm": [
+          0.0,
+          0.2614
+        ],
+        "local_gain": [
+          0.0,
+          0.0107
+        ]
+      },
+      "cast_only_predicted_label": "bcm_recv",
+      "cast_only_exact_match": true
+    },
+    {
+      "case_id": "v5_case_03",
+      "description": "Single rule: presynaptic BCM sending (tau=28d)",
+      "true_label": "bcm_send",
+      "true_tau_theta": 28.0,
+      "true_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.0,
+        "bcm_send": 1.0,
+        "het_norm": 0.0,
+        "local_gain": 0.0
+      },
+      "joint_predicted_label": "bcm_send",
+      "joint_status": "identified",
+      "joint_exact_match": true,
+      "joint_extra_fp_rules": [],
+      "joint_best_tau_theta": 14.0,
+      "joint_tau_exact": false,
+      "joint_tau_within_octave": true,
+      "joint_tau_bootstrap_ci_95": [
+        7.0,
+        28.0
+      ],
+      "joint_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.0,
+        "bcm_send": 1.2598,
+        "het_norm": 0.0,
+        "local_gain": 0.0
+      },
+      "joint_weight_mae": 0.052,
+      "joint_projected_noise_var": 5.4212,
+      "joint_delta_bic_vs_null": 246.741,
+      "joint_delta_bic_vs_runner_up": 7.315,
+      "joint_runner_up": "bcm_prod+bcm_send",
+      "joint_min_pair_sep": 3.924,
+      "joint_worst_pair": "bcm_recv_vs_bcm_send",
+      "joint_bootstrap_ci_95": {
+        "bcm_prod": [
+          0.0,
+          0.3831
+        ],
+        "bcm_recv": [
+          0.0,
+          0.3304
+        ],
+        "bcm_send": [
+          0.3921,
+          1.2608
+        ],
+        "het_norm": [
+          0.0,
+          0.0188
+        ],
+        "local_gain": [
+          0.0,
+          0.0054
+        ]
+      },
+      "cast_only_predicted_label": "bcm_send",
+      "cast_only_exact_match": true
+    },
+    {
+      "case_id": "v5_case_04",
+      "description": "Single rule: heterosynaptic incoming-drive normalization",
+      "true_label": "het_norm",
+      "true_tau_theta": 28.0,
+      "true_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.0,
+        "het_norm": 1.0,
+        "local_gain": 0.0
+      },
+      "joint_predicted_label": "het_norm",
+      "joint_status": "identified",
+      "joint_exact_match": true,
+      "joint_extra_fp_rules": [],
+      "joint_best_tau_theta": 14.0,
+      "joint_tau_exact": null,
+      "joint_tau_within_octave": null,
+      "joint_tau_bootstrap_ci_95": [
+        7.0,
+        56.0
+      ],
+      "joint_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.0,
+        "het_norm": 1.0067,
+        "local_gain": 0.0
+      },
+      "joint_weight_mae": 0.0013,
+      "joint_projected_noise_var": 4.6466,
+      "joint_delta_bic_vs_null": 348.809,
+      "joint_delta_bic_vs_runner_up": 10.083,
+      "joint_runner_up": "bcm_recv+het_norm",
+      "joint_min_pair_sep": 2.276,
+      "joint_worst_pair": "bcm_recv_vs_bcm_send",
+      "joint_bootstrap_ci_95": {
+        "bcm_prod": [
+          0.0,
+          0.1777
+        ],
+        "bcm_recv": [
+          0.0,
+          0.5886
+        ],
+        "bcm_send": [
+          0.0,
+          0.4958
+        ],
+        "het_norm": [
+          0.904,
+          1.4971
+        ],
+        "local_gain": [
+          0.0,
+          0.0076
+        ]
+      },
+      "cast_only_predicted_label": "het_norm",
+      "cast_only_exact_match": true
+    },
+    {
+      "case_id": "v5_case_05",
+      "description": "Single rule: homeostatic local gain",
+      "true_label": "local_gain",
+      "true_tau_theta": 28.0,
+      "true_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.0,
+        "het_norm": 0.0,
+        "local_gain": 1.0
+      },
+      "joint_predicted_label": "local_gain",
+      "joint_status": "identified",
+      "joint_exact_match": true,
+      "joint_extra_fp_rules": [],
+      "joint_best_tau_theta": 7.0,
+      "joint_tau_exact": null,
+      "joint_tau_within_octave": null,
+      "joint_tau_bootstrap_ci_95": [
+        7.0,
+        56.0
+      ],
+      "joint_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.0,
+        "het_norm": 0.0,
+        "local_gain": 0.9959
+      },
+      "joint_weight_mae": 0.0008,
+      "joint_projected_noise_var": 4.0431,
+      "joint_delta_bic_vs_null": 2757.912,
+      "joint_delta_bic_vs_runner_up": 10.896,
+      "joint_runner_up": "bcm_send+local_gain",
+      "joint_min_pair_sep": 1.894,
+      "joint_worst_pair": "bcm_recv_vs_bcm_send",
+      "joint_bootstrap_ci_95": {
+        "bcm_prod": [
+          0.0,
+          0.2959
+        ],
+        "bcm_recv": [
+          0.0,
+          0.1853
+        ],
+        "bcm_send": [
+          0.0,
+          0.3665
+        ],
+        "het_norm": [
+          0.0,
+          0.1101
+        ],
+        "local_gain": [
+          0.9578,
+          0.9994
+        ]
+      },
+      "cast_only_predicted_label": "local_gain",
+      "cast_only_exact_match": true
+    },
+    {
+      "case_id": "v5_case_06",
+      "description": "2-rule mix: BCM product + local_gain (tau=14d)",
+      "true_label": "bcm_prod+local_gain",
+      "true_tau_theta": 14.0,
+      "true_weights": {
+        "bcm_prod": 0.85,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.0,
+        "het_norm": 0.0,
+        "local_gain": 0.9
+      },
+      "joint_predicted_label": "bcm_prod+local_gain",
+      "joint_status": "identified",
+      "joint_exact_match": true,
+      "joint_extra_fp_rules": [],
+      "joint_best_tau_theta": 14.0,
+      "joint_tau_exact": true,
+      "joint_tau_within_octave": true,
+      "joint_tau_bootstrap_ci_95": [
+        14.0,
+        56.0
+      ],
+      "joint_weights": {
+        "bcm_prod": 0.8021,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.0,
+        "het_norm": 0.0,
+        "local_gain": 0.9045
+      },
+      "joint_weight_mae": 0.0105,
+      "joint_projected_noise_var": 4.4084,
+      "joint_delta_bic_vs_null": 1957.556,
+      "joint_delta_bic_vs_runner_up": 1.903,
+      "joint_runner_up": "bcm_recv+local_gain",
+      "joint_min_pair_sep": 2.256,
+      "joint_worst_pair": "bcm_recv_vs_bcm_send",
+      "joint_bootstrap_ci_95": {
+        "bcm_prod": [
+          0.1922,
+          0.8534
+        ],
+        "bcm_recv": [
+          0.0,
+          0.4551
+        ],
+        "bcm_send": [
+          0.0,
+          0.5077
+        ],
+        "het_norm": [
+          0.0,
+          0.2945
+        ],
+        "local_gain": [
+          0.8696,
+          0.914
+        ]
+      },
+      "cast_only_predicted_label": "bcm_prod+local_gain",
+      "cast_only_exact_match": true
+    },
+    {
+      "case_id": "v5_case_07",
+      "description": "2-rule mix: slow BCM receiving + het_norm (tau=56d)",
+      "true_label": "bcm_recv+het_norm",
+      "true_tau_theta": 56.0,
+      "true_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.85,
+        "bcm_send": 0.0,
+        "het_norm": 0.85,
+        "local_gain": 0.0
+      },
+      "joint_predicted_label": "cannot_tell",
+      "joint_status": "cannot_tell",
+      "joint_exact_match": false,
+      "joint_extra_fp_rules": [],
+      "joint_best_tau_theta": 14.0,
+      "joint_tau_exact": false,
+      "joint_tau_within_octave": false,
+      "joint_tau_bootstrap_ci_95": [
+        14.0,
+        56.0
+      ],
+      "joint_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.0,
+        "het_norm": 0.4125,
+        "local_gain": 0.0
+      },
+      "joint_weight_mae": 0.2575,
+      "joint_projected_noise_var": 4.5559,
+      "joint_delta_bic_vs_null": 85.727,
+      "joint_delta_bic_vs_runner_up": 0.632,
+      "joint_runner_up": "bcm_recv+het_norm",
+      "joint_min_pair_sep": 3.052,
+      "joint_worst_pair": "bcm_recv_vs_bcm_send",
+      "joint_bootstrap_ci_95": {
+        "bcm_prod": [
+          0.0,
+          0.1603
+        ],
+        "bcm_recv": [
+          0.0304,
+          0.7438
+        ],
+        "bcm_send": [
+          0.0,
+          0.5951
+        ],
+        "het_norm": [
+          0.4996,
+          0.8279
+        ],
+        "local_gain": [
+          0.0,
+          0.0078
+        ]
+      },
+      "cast_only_predicted_label": "het_norm",
+      "cast_only_exact_match": false
+    },
+    {
+      "case_id": "v5_case_08",
+      "description": "2-rule mix: fast BCM product + het_norm (tau=7d)",
+      "true_label": "bcm_prod+het_norm",
+      "true_tau_theta": 7.0,
+      "true_weights": {
+        "bcm_prod": 0.85,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.0,
+        "het_norm": 0.85,
+        "local_gain": 0.0
+      },
+      "joint_predicted_label": "bcm_prod+het_norm",
+      "joint_status": "identified",
+      "joint_exact_match": true,
+      "joint_extra_fp_rules": [],
+      "joint_best_tau_theta": 7.0,
+      "joint_tau_exact": true,
+      "joint_tau_within_octave": true,
+      "joint_tau_bootstrap_ci_95": [
+        7.0,
+        14.35
+      ],
+      "joint_weights": {
+        "bcm_prod": 0.8812,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.0,
+        "het_norm": 0.9155,
+        "local_gain": 0.0
+      },
+      "joint_weight_mae": 0.0193,
+      "joint_projected_noise_var": 6.4773,
+      "joint_delta_bic_vs_null": 169.527,
+      "joint_delta_bic_vs_runner_up": 3.356,
+      "joint_runner_up": "het_norm",
+      "joint_min_pair_sep": 1.488,
+      "joint_worst_pair": "bcm_recv_vs_bcm_send",
+      "joint_bootstrap_ci_95": {
+        "bcm_prod": [
+          0.2615,
+          1.254
+        ],
+        "bcm_recv": [
+          0.0,
+          0.7154
+        ],
+        "bcm_send": [
+          0.0,
+          0.304
+        ],
+        "het_norm": [
+          0.6489,
+          1.2353
+        ],
+        "local_gain": [
+          0.0,
+          0.011
+        ]
+      },
+      "cast_only_predicted_label": "het_norm",
+      "cast_only_exact_match": false
+    },
+    {
+      "case_id": "v5_case_09",
+      "description": "Asymmetric two-rate kinetics (eta != lam_active heterogeneity): BCM sending + local_gain",
+      "true_label": "bcm_send+local_gain",
+      "true_tau_theta": 28.0,
+      "true_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.85,
+        "het_norm": 0.0,
+        "local_gain": 0.85
+      },
+      "joint_predicted_label": "bcm_send+local_gain",
+      "joint_status": "identified",
+      "joint_exact_match": true,
+      "joint_extra_fp_rules": [],
+      "joint_best_tau_theta": 28.0,
+      "joint_tau_exact": true,
+      "joint_tau_within_octave": true,
+      "joint_tau_bootstrap_ci_95": [
+        28.0,
+        56.0
+      ],
+      "joint_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.9711,
+        "het_norm": 0.0,
+        "local_gain": 0.858
+      },
+      "joint_weight_mae": 0.0258,
+      "joint_projected_noise_var": 3.9512,
+      "joint_delta_bic_vs_null": 2373.194,
+      "joint_delta_bic_vs_runner_up": 5.453,
+      "joint_runner_up": "bcm_recv+local_gain",
+      "joint_min_pair_sep": 3.112,
+      "joint_worst_pair": "bcm_prod_vs_bcm_recv",
+      "joint_bootstrap_ci_95": {
+        "bcm_prod": [
+          0.0,
+          0.4786
+        ],
+        "bcm_recv": [
+          0.0,
+          0.5271
+        ],
+        "bcm_send": [
+          0.2645,
+          0.9777
+        ],
+        "het_norm": [
+          0.0,
+          0.2463
+        ],
+        "local_gain": [
+          0.8476,
+          0.8788
+        ]
+      },
+      "cast_only_predicted_label": "bcm_send+local_gain",
+      "cast_only_exact_match": true
+    },
+    {
+      "case_id": "v5_case_10",
+      "description": "Null control: frozen no-plasticity brain",
+      "true_label": "no_rule",
+      "true_tau_theta": 28.0,
+      "true_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.0,
+        "het_norm": 0.0,
+        "local_gain": 0.0
+      },
+      "joint_predicted_label": "no_rule",
+      "joint_status": "no_rule",
+      "joint_exact_match": true,
+      "joint_extra_fp_rules": [],
+      "joint_best_tau_theta": 28.0,
+      "joint_tau_exact": null,
+      "joint_tau_within_octave": null,
+      "joint_tau_bootstrap_ci_95": [
+        7.0,
+        56.0
+      ],
+      "joint_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.0,
+        "het_norm": 0.0,
+        "local_gain": 0.0
+      },
+      "joint_weight_mae": 0.0,
+      "joint_projected_noise_var": 3.4616,
+      "joint_delta_bic_vs_null": 0.0,
+      "joint_delta_bic_vs_runner_up": 0.0,
+      "joint_runner_up": "no_rule",
+      "joint_min_pair_sep": 4.9,
+      "joint_worst_pair": "bcm_recv_vs_bcm_send",
+      "joint_bootstrap_ci_95": {
+        "bcm_prod": [
+          0.0,
+          0.0
+        ],
+        "bcm_recv": [
+          0.0,
+          0.1536
+        ],
+        "bcm_send": [
+          0.0,
+          0.1739
+        ],
+        "het_norm": [
+          0.0,
+          0.0
+        ],
+        "local_gain": [
+          0.0,
+          0.0042
+        ]
+      },
+      "cast_only_predicted_label": "no_rule",
+      "cast_only_exact_match": true
+    }
+  ],
+  "null_battery": [
+    {
+      "null_run": 1,
+      "predicted_label": "no_rule",
+      "status": "no_rule",
+      "delta_bic_vs_null": 0.0,
+      "projected_noise_var": 3.8596,
+      "false_alarm": false
+    },
+    {
+      "null_run": 2,
+      "predicted_label": "no_rule",
+      "status": "no_rule",
+      "delta_bic_vs_null": 0.0,
+      "projected_noise_var": 3.8642,
+      "false_alarm": false
+    },
+    {
+      "null_run": 3,
+      "predicted_label": "no_rule",
+      "status": "no_rule",
+      "delta_bic_vs_null": 0.0,
+      "projected_noise_var": 5.3603,
+      "false_alarm": false
+    },
+    {
+      "null_run": 4,
+      "predicted_label": "no_rule",
+      "status": "no_rule",
+      "delta_bic_vs_null": 0.0,
+      "projected_noise_var": 4.2935,
+      "false_alarm": false
+    },
+    {
+      "null_run": 5,
+      "predicted_label": "no_rule",
+      "status": "no_rule",
+      "delta_bic_vs_null": 0.0,
+      "projected_noise_var": 5.4502,
+      "false_alarm": false
+    }
+  ],
+  "summary": {
+    "joint_3_cohort_exact_recovery": "9/10",
+    "joint_3_cohort_exact_count": 9,
+    "joint_extra_fp_rule_cases": 0,
+    "cast_only_exact_recovery": "8/10",
+    "cast_only_exact_count": 8,
+    "mean_weight_mae_joint": 0.0413,
+    "null_false_alarms_total": "0/6",
+    "null_false_alarm_count": 0,
+    "bcm_tau_exact_recovery": "5/7",
+    "bcm_tau_within_octave": "6/7",
+    "gate_support_pass": true,
+    "gate_zero_false_alarms": true,
+    "gate_weight_mae_le_005": true,
+    "gate_tau_regime_pass": true,
+    "gate_pass": true
+  }
+}

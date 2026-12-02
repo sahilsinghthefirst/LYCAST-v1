@@ -1,0 +1,226 @@
+{
+  "stage": "V4-E0",
+  "gate1_mou_cayley_smith": {
+    "n_regions_tested": 64,
+    "cayley_smith_max_abs_err_vs_scipy": 1.61e-15,
+    "continuous_lyapunov_rel_res": 7.109e-17,
+    "multi_tr_psd_checks": {
+      "TR_1.1s": {
+        "min_eig_Q_tr": 0.1779,
+        "discrete_lyap_max_err": 6.939e-18,
+        "psd_pass": true
+      },
+      "TR_1.41s": {
+        "min_eig_Q_tr": 0.1861,
+        "discrete_lyap_max_err": 5.551e-17,
+        "psd_pass": true
+      },
+      "TR_2.0s": {
+        "min_eig_Q_tr": 0.1903,
+        "discrete_lyap_max_err": 6.939e-18,
+        "psd_pass": true
+      },
+      "TR_2.2s": {
+        "min_eig_Q_tr": 0.1908,
+        "discrete_lyap_max_err": 5.551e-17,
+        "psd_pass": true
+      }
+    },
+    "vjp_grad_J_max_err_vs_fd": 9.491e-10,
+    "vjp_grad_Sigma_in_max_err_vs_fd": 4.751e-10,
+    "patch1_spectral_posthoc_max_err": 2.942e-15,
+    "patch1_n_complex_eigs": 44,
+    "gate_pass": true
+  },
+  "gate2_external_data_audit": {
+    "ds007022_learning_brain": {
+      "dataset_id": "ds007022",
+      "snapshot_tag": "1.1.0",
+      "license": "CC0",
+      "preprocessed_space": "MNI152NLin2009cAsym (fMRIPrep, 78x93x78, 2.5mm iso)",
+      "tr_sec": 1.41,
+      "n_frames": 425,
+      "arms": {
+        "Braille": {
+          "n_subjects": 17,
+          "n_subjects_ge5_rest": 17,
+          "total_rest_scans": 100
+        },
+        "Music": {
+          "n_subjects": 24,
+          "n_subjects_ge5_rest": 24,
+          "total_rest_scans": 168
+        },
+        "Control": {
+          "n_subjects": 19,
+          "n_subjects_ge5_rest": 18,
+          "total_rest_scans": 108
+        }
+      },
+      "total_rest_scans": 376,
+      "anomalous_small_files_lt_100mb": [
+        {
+          "subject": "sub-101",
+          "session": "ses-0",
+          "size_mb": 33.6,
+          "key": "ds007022/derivatives/fMRIPrep/sub-101/ses-0/func/sub-101_ses-0_task-rest_space-MNI152NLin2009cAsym_desc-preproc_bold.nii.gz"
+        }
+      ],
+      "direct_s3_access": true
+    },
+    "scidata2025_rtms": {
+      "paper_doi": "10.1038/s41597-025-06398-3",
+      "pmcid": "PMC12827300",
+      "repository": "Science Data Bank (CCNP)",
+      "dataset_doi": "10.57760/sciencedb.27771",
+      "cstr": "31253.11.sciencedb.27771",
+      "landing_url": "https://www.scidb.cn/en/detail?dataSetId=b428a1784e53419cb5a4db847df708e9",
+      "nature_http_status": 200,
+      "scidb_page_http_status": 200,
+      "datacite_http_status": 200,
+      "license": "CC-BY 4.0 (PUBLIC, V3.0.0)",
+      "total_size_gb": 4.51,
+      "n_subjects": 46,
+      "arms": [
+        "function_specific_10Hz_rTMS",
+        "hand_hotspot_10Hz_rTMS",
+        "motor_training_control"
+      ],
+      "tr_sec": 2.0,
+      "n_frames": 255,
+      "sessions": [
+        "pre",
+        "post (after 7d x 1800 pulses @ 10Hz 100% RMT)"
+      ],
+      "files_described": [
+        "rest-fMRI.zip",
+        "Target.docx",
+        "Spatial Kinematic Characteristics.xls"
+      ],
+      "bids_format": "Raw BIDS NIfTI (64x64x41, 3.4mm) - requires MNI normalization or ScienceDB web download",
+      "programmatic_direct_file_url_in_croissant": false
+    }
+  },
+  "gate3_joint_t4_5rule_conditioning": {
+    "basis_rules": [
+      "product",
+      "receiving",
+      "sending",
+      "global",
+      "local_gain"
+    ],
+    "n_regions": 64,
+    "noise_floor": 0.05,
+    "protocols": {
+      "cast_only": {
+        "singular_values_5": [
+          21.4574,
+          12.5707,
+          3.3191,
+          1.7038,
+          0.9967
+        ],
+        "sigma_5": 0.9967,
+        "condition_number_s1_s5": 21.53,
+        "min_pair_sep": 1.507,
+        "worst_pair": "product_vs_receiving",
+        "all_10_pair_seps": {
+          "product_vs_receiving": 1.507,
+          "product_vs_sending": 3.366,
+          "product_vs_global": 1.708,
+          "product_vs_local_gain": 9.469,
+          "receiving_vs_sending": 3.732,
+          "receiving_vs_global": 1.732,
+          "receiving_vs_local_gain": 8.336,
+          "sending_vs_global": 1.896,
+          "sending_vs_local_gain": 5.723,
+          "global_vs_local_gain": 2.22
+        }
+      },
+      "cast_plus_training": {
+        "singular_values_5": [
+          54.7265,
+          34.7701,
+          7.8378,
+          4.1948,
+          3.4281
+        ],
+        "sigma_5": 3.4281,
+        "condition_number_s1_s5": 15.96,
+        "min_pair_sep": 3.495,
+        "worst_pair": "product_vs_global",
+        "all_10_pair_seps": {
+          "product_vs_receiving": 8.136,
+          "product_vs_sending": 5.123,
+          "product_vs_global": 3.495,
+          "product_vs_local_gain": 37.055,
+          "receiving_vs_sending": 9.995,
+          "receiving_vs_global": 3.65,
+          "receiving_vs_local_gain": 22.363,
+          "sending_vs_global": 3.521,
+          "sending_vs_local_gain": 23.817,
+          "global_vs_local_gain": 5.244
+        }
+      },
+      "cast_plus_rtms": {
+        "singular_values_5": [
+          23.077,
+          15.8615,
+          5.1697,
+          2.7299,
+          1.8166
+        ],
+        "sigma_5": 1.8166,
+        "condition_number_s1_s5": 12.7,
+        "min_pair_sep": 1.856,
+        "worst_pair": "receiving_vs_global",
+        "all_10_pair_seps": {
+          "product_vs_receiving": 4.951,
+          "product_vs_sending": 3.819,
+          "product_vs_global": 1.969,
+          "product_vs_local_gain": 13.563,
+          "receiving_vs_sending": 6.152,
+          "receiving_vs_global": 1.856,
+          "receiving_vs_local_gain": 8.868,
+          "sending_vs_global": 2.072,
+          "sending_vs_local_gain": 7.99,
+          "global_vs_local_gain": 2.313
+        }
+      },
+      "joint_3_cohorts": {
+        "singular_values_5": [
+          55.8812,
+          35.4533,
+          8.4854,
+          4.3709,
+          3.4973
+        ],
+        "sigma_5": 3.4973,
+        "condition_number_s1_s5": 15.98,
+        "min_pair_sep": 3.585,
+        "worst_pair": "product_vs_global",
+        "all_10_pair_seps": {
+          "product_vs_receiving": 8.71,
+          "product_vs_sending": 5.418,
+          "product_vs_global": 3.585,
+          "product_vs_local_gain": 37.767,
+          "receiving_vs_sending": 10.738,
+          "receiving_vs_global": 3.712,
+          "receiving_vs_local_gain": 22.567,
+          "sending_vs_global": 3.62,
+          "sending_vs_local_gain": 24.461,
+          "global_vs_local_gain": 5.284
+        }
+      }
+    },
+    "sigma_5_lift_joint_vs_cast": 3.509,
+    "min_pair_sep_lift_joint_vs_cast": 2.379,
+    "gate_pass_sigma5_ge_2x": true
+  },
+  "gates_summary": {
+    "mou_cayley_smith_pass": true,
+    "ds007022_s3_ready": true,
+    "scidata2025_rtms_metadata_verified": true,
+    "joint_t4_sigma5_ge_2x_pass": true
+  }
+}

@@ -1,0 +1,615 @@
+{
+  "stage": "V4-E1",
+  "n_regions": 32,
+  "seed": 202641,
+  "basis_rules": [
+    "product",
+    "receiving",
+    "sending",
+    "global",
+    "local_gain"
+  ],
+  "n_subsets_evaluated_per_case": 32,
+  "n_bootstrap": 1000,
+  "cases": [
+    {
+      "case_id": "v4_case_01",
+      "description": "Single rule: Hebbian product",
+      "true_label": "product",
+      "true_weights": {
+        "product": 1.0,
+        "receiving": 0.0,
+        "sending": 0.0,
+        "global": 0.0,
+        "local_gain": 0.0
+      },
+      "joint_predicted_label": "product",
+      "joint_status": "identified",
+      "joint_exact_match": true,
+      "joint_weights": {
+        "product": 1.0025,
+        "receiving": 0.0,
+        "sending": 0.0,
+        "global": 0.0,
+        "local_gain": 0.0
+      },
+      "joint_weight_mae": 0.0005,
+      "joint_delta_bic_vs_null": 1795.62,
+      "joint_delta_bic_vs_runner_up": 6.495,
+      "joint_runner_up": "product+sending",
+      "joint_min_pair_sep": 5.291,
+      "joint_worst_pair": "product_vs_global",
+      "joint_bootstrap_ci_95": {
+        "product": [
+          0.681,
+          0.945
+        ],
+        "receiving": [
+          0.0,
+          0.296
+        ],
+        "sending": [
+          0.0627,
+          0.4868
+        ],
+        "global": [
+          0.0,
+          0.1901
+        ],
+        "local_gain": [
+          0.0,
+          0.0079
+        ]
+      },
+      "joint_active_ci_excludes_zero": true,
+      "cast_only_predicted_label": "product",
+      "cast_only_status": "identified",
+      "cast_only_exact_match": true,
+      "cast_only_min_pair_sep": 3.056
+    },
+    {
+      "case_id": "v4_case_02",
+      "description": "Single rule: post-synaptic receiving",
+      "true_label": "receiving",
+      "true_weights": {
+        "product": 0.0,
+        "receiving": 1.0,
+        "sending": 0.0,
+        "global": 0.0,
+        "local_gain": 0.0
+      },
+      "joint_predicted_label": "receiving",
+      "joint_status": "identified",
+      "joint_exact_match": true,
+      "joint_weights": {
+        "product": 0.0,
+        "receiving": 1.115,
+        "sending": 0.0,
+        "global": 0.0,
+        "local_gain": 0.0
+      },
+      "joint_weight_mae": 0.023,
+      "joint_delta_bic_vs_null": 554.13,
+      "joint_delta_bic_vs_runner_up": 59.783,
+      "joint_runner_up": "product",
+      "joint_min_pair_sep": 4.177,
+      "joint_worst_pair": "product_vs_global",
+      "joint_bootstrap_ci_95": {
+        "product": [
+          0.0,
+          0.1462
+        ],
+        "receiving": [
+          0.9193,
+          1.155
+        ],
+        "sending": [
+          0.0,
+          0.1567
+        ],
+        "global": [
+          0.0,
+          0.0393
+        ],
+        "local_gain": [
+          0.0,
+          0.005
+        ]
+      },
+      "joint_active_ci_excludes_zero": true,
+      "cast_only_predicted_label": "receiving",
+      "cast_only_status": "identified",
+      "cast_only_exact_match": true,
+      "cast_only_min_pair_sep": 3.946
+    },
+    {
+      "case_id": "v4_case_03",
+      "description": "Single rule: pre-synaptic sending",
+      "true_label": "sending",
+      "true_weights": {
+        "product": 0.0,
+        "receiving": 0.0,
+        "sending": 1.0,
+        "global": 0.0,
+        "local_gain": 0.0
+      },
+      "joint_predicted_label": "sending",
+      "joint_status": "identified",
+      "joint_exact_match": true,
+      "joint_weights": {
+        "product": 0.0,
+        "receiving": 0.0,
+        "sending": 1.0083,
+        "global": 0.0,
+        "local_gain": 0.0
+      },
+      "joint_weight_mae": 0.0017,
+      "joint_delta_bic_vs_null": 379.436,
+      "joint_delta_bic_vs_runner_up": 61.765,
+      "joint_runner_up": "product",
+      "joint_min_pair_sep": 4.904,
+      "joint_worst_pair": "product_vs_global",
+      "joint_bootstrap_ci_95": {
+        "product": [
+          0.0,
+          0.0
+        ],
+        "receiving": [
+          0.0,
+          0.1162
+        ],
+        "sending": [
+          0.8669,
+          1.1121
+        ],
+        "global": [
+          0.0,
+          0.1577
+        ],
+        "local_gain": [
+          0.0,
+          0.0082
+        ]
+      },
+      "joint_active_ci_excludes_zero": true,
+      "cast_only_predicted_label": "sending",
+      "cast_only_status": "identified",
+      "cast_only_exact_match": true,
+      "cast_only_min_pair_sep": 3.219
+    },
+    {
+      "case_id": "v4_case_04",
+      "description": "Single rule: brain-wide global broadcast",
+      "true_label": "global",
+      "true_weights": {
+        "product": 0.0,
+        "receiving": 0.0,
+        "sending": 0.0,
+        "global": 1.0,
+        "local_gain": 0.0
+      },
+      "joint_predicted_label": "global",
+      "joint_status": "identified",
+      "joint_exact_match": true,
+      "joint_weights": {
+        "product": 0.0,
+        "receiving": 0.0,
+        "sending": 0.0,
+        "global": 0.9004,
+        "local_gain": 0.0
+      },
+      "joint_weight_mae": 0.0199,
+      "joint_delta_bic_vs_null": 41.853,
+      "joint_delta_bic_vs_runner_up": 4.674,
+      "joint_runner_up": "product",
+      "joint_min_pair_sep": 5.511,
+      "joint_worst_pair": "product_vs_global",
+      "joint_bootstrap_ci_95": {
+        "product": [
+          0.0,
+          0.1273
+        ],
+        "receiving": [
+          0.0,
+          0.1559
+        ],
+        "sending": [
+          0.0,
+          0.0536
+        ],
+        "global": [
+          0.3863,
+          0.7716
+        ],
+        "local_gain": [
+          0.0,
+          0.0059
+        ]
+      },
+      "joint_active_ci_excludes_zero": true,
+      "cast_only_predicted_label": "global",
+      "cast_only_status": "identified",
+      "cast_only_exact_match": true,
+      "cast_only_min_pair_sep": 4.505
+    },
+    {
+      "case_id": "v4_case_05",
+      "description": "Single rule: homeostatic local gain",
+      "true_label": "local_gain",
+      "true_weights": {
+        "product": 0.0,
+        "receiving": 0.0,
+        "sending": 0.0,
+        "global": 0.0,
+        "local_gain": 1.0
+      },
+      "joint_predicted_label": "local_gain",
+      "joint_status": "identified",
+      "joint_exact_match": true,
+      "joint_weights": {
+        "product": 0.0,
+        "receiving": 0.0,
+        "sending": 0.0,
+        "global": 0.0,
+        "local_gain": 0.9964
+      },
+      "joint_weight_mae": 0.0007,
+      "joint_delta_bic_vs_null": 9913.666,
+      "joint_delta_bic_vs_runner_up": 9913.666,
+      "joint_runner_up": "no_rule",
+      "joint_min_pair_sep": 2.161,
+      "joint_worst_pair": "product_vs_global",
+      "joint_bootstrap_ci_95": {
+        "product": [
+          0.0,
+          0.0
+        ],
+        "receiving": [
+          0.0,
+          0.0
+        ],
+        "sending": [
+          0.0,
+          0.163
+        ],
+        "global": [
+          0.0,
+          0.42
+        ],
+        "local_gain": [
+          0.9848,
+          1.012
+        ]
+      },
+      "joint_active_ci_excludes_zero": true,
+      "cast_only_predicted_label": "local_gain",
+      "cast_only_status": "identified",
+      "cast_only_exact_match": true,
+      "cast_only_min_pair_sep": 2.007
+    },
+    {
+      "case_id": "v4_case_06",
+      "description": "2-rule mix: product + local_gain",
+      "true_label": "product+local_gain",
+      "true_weights": {
+        "product": 0.85,
+        "receiving": 0.0,
+        "sending": 0.0,
+        "global": 0.0,
+        "local_gain": 0.9
+      },
+      "joint_predicted_label": "product+local_gain",
+      "joint_status": "identified",
+      "joint_exact_match": true,
+      "joint_weights": {
+        "product": 0.8087,
+        "receiving": 0.0,
+        "sending": 0.0,
+        "global": 0.0,
+        "local_gain": 0.892
+      },
+      "joint_weight_mae": 0.0099,
+      "joint_delta_bic_vs_null": 11009.711,
+      "joint_delta_bic_vs_runner_up": 8.704,
+      "joint_runner_up": "product+receiving+local_gain",
+      "joint_min_pair_sep": 2.875,
+      "joint_worst_pair": "product_vs_global",
+      "joint_bootstrap_ci_95": {
+        "product": [
+          0.13,
+          0.8428
+        ],
+        "receiving": [
+          0.0,
+          0.8009
+        ],
+        "sending": [
+          0.0,
+          0.3867
+        ],
+        "global": [
+          0.0,
+          0.5174
+        ],
+        "local_gain": [
+          0.8787,
+          0.9033
+        ]
+      },
+      "joint_active_ci_excludes_zero": true,
+      "cast_only_predicted_label": "product+local_gain",
+      "cast_only_status": "identified",
+      "cast_only_exact_match": true,
+      "cast_only_min_pair_sep": 2.847
+    },
+    {
+      "case_id": "v4_case_07",
+      "description": "2-rule mix: symmetric receiving + sending",
+      "true_label": "receiving+sending",
+      "true_weights": {
+        "product": 0.0,
+        "receiving": 0.65,
+        "sending": 0.65,
+        "global": 0.0,
+        "local_gain": 0.0
+      },
+      "joint_predicted_label": "receiving+sending",
+      "joint_status": "identified",
+      "joint_exact_match": true,
+      "joint_weights": {
+        "product": 0.0,
+        "receiving": 0.5811,
+        "sending": 0.7697,
+        "global": 0.0,
+        "local_gain": 0.0
+      },
+      "joint_weight_mae": 0.0377,
+      "joint_delta_bic_vs_null": 873.744,
+      "joint_delta_bic_vs_runner_up": 8.006,
+      "joint_runner_up": "product+receiving+sending",
+      "joint_min_pair_sep": 5.302,
+      "joint_worst_pair": "product_vs_global",
+      "joint_bootstrap_ci_95": {
+        "product": [
+          0.0,
+          0.2903
+        ],
+        "receiving": [
+          0.2619,
+          0.6468
+        ],
+        "sending": [
+          0.5307,
+          0.7519
+        ],
+        "global": [
+          0.0,
+          0.4309
+        ],
+        "local_gain": [
+          0.0,
+          0.0047
+        ]
+      },
+      "joint_active_ci_excludes_zero": true,
+      "cast_only_predicted_label": "product+sending",
+      "cast_only_status": "identified",
+      "cast_only_exact_match": false,
+      "cast_only_min_pair_sep": 3.685
+    },
+    {
+      "case_id": "v4_case_08",
+      "description": "2-rule mix: receiving + global",
+      "true_label": "receiving+global",
+      "true_weights": {
+        "product": 0.0,
+        "receiving": 0.8,
+        "sending": 0.0,
+        "global": 0.8,
+        "local_gain": 0.0
+      },
+      "joint_predicted_label": "receiving+global",
+      "joint_status": "identified",
+      "joint_exact_match": true,
+      "joint_weights": {
+        "product": 0.0,
+        "receiving": 0.7904,
+        "sending": 0.0,
+        "global": 0.9352,
+        "local_gain": 0.0
+      },
+      "joint_weight_mae": 0.029,
+      "joint_delta_bic_vs_null": 624.414,
+      "joint_delta_bic_vs_runner_up": 16.039,
+      "joint_runner_up": "receiving",
+      "joint_min_pair_sep": 5.111,
+      "joint_worst_pair": "product_vs_global",
+      "joint_bootstrap_ci_95": {
+        "product": [
+          0.0,
+          0.0623
+        ],
+        "receiving": [
+          0.6868,
+          0.8223
+        ],
+        "sending": [
+          0.0,
+          0.1036
+        ],
+        "global": [
+          0.7551,
+          1.0919
+        ],
+        "local_gain": [
+          0.0,
+          0.0
+        ]
+      },
+      "joint_active_ci_excludes_zero": true,
+      "cast_only_predicted_label": "receiving+global",
+      "cast_only_status": "identified",
+      "cast_only_exact_match": true,
+      "cast_only_min_pair_sep": 3.467
+    },
+    {
+      "case_id": "v4_case_09",
+      "description": "3-rule mix: product + sending + local_gain",
+      "true_label": "product+sending+local_gain",
+      "true_weights": {
+        "product": 0.7,
+        "receiving": 0.0,
+        "sending": 0.65,
+        "global": 0.0,
+        "local_gain": 0.8
+      },
+      "joint_predicted_label": "product+local_gain",
+      "joint_status": "identified",
+      "joint_exact_match": false,
+      "joint_weights": {
+        "product": 1.0217,
+        "receiving": 0.0,
+        "sending": 0.0,
+        "global": 0.0,
+        "local_gain": 0.8012
+      },
+      "joint_weight_mae": 0.1946,
+      "joint_delta_bic_vs_null": 5549.44,
+      "joint_delta_bic_vs_runner_up": 6.431,
+      "joint_runner_up": "product+sending+local_gain",
+      "joint_min_pair_sep": 2.247,
+      "joint_worst_pair": "product_vs_global",
+      "joint_bootstrap_ci_95": {
+        "product": [
+          0.0,
+          0.8982
+        ],
+        "receiving": [
+          0.0,
+          0.8586
+        ],
+        "sending": [
+          0.1025,
+          1.1427
+        ],
+        "global": [
+          0.3514,
+          0.8382
+        ],
+        "local_gain": [
+          0.7803,
+          0.8138
+        ]
+      },
+      "joint_active_ci_excludes_zero": false,
+      "cast_only_predicted_label": "product+local_gain",
+      "cast_only_status": "identified",
+      "cast_only_exact_match": false,
+      "cast_only_min_pair_sep": 2.599
+    },
+    {
+      "case_id": "v4_case_10",
+      "description": "Null control: frozen no-plasticity brain",
+      "true_label": "no_rule",
+      "true_weights": {
+        "product": 0.0,
+        "receiving": 0.0,
+        "sending": 0.0,
+        "global": 0.0,
+        "local_gain": 0.0
+      },
+      "joint_predicted_label": "no_rule",
+      "joint_status": "no_rule",
+      "joint_exact_match": true,
+      "joint_weights": {
+        "product": 0.0,
+        "receiving": 0.0,
+        "sending": 0.0,
+        "global": 0.0,
+        "local_gain": 0.0
+      },
+      "joint_weight_mae": 0.0,
+      "joint_delta_bic_vs_null": 0.0,
+      "joint_delta_bic_vs_runner_up": 0.0,
+      "joint_runner_up": "no_rule",
+      "joint_min_pair_sep": 4.397,
+      "joint_worst_pair": "product_vs_global",
+      "joint_bootstrap_ci_95": {
+        "product": [
+          0.0,
+          0.0
+        ],
+        "receiving": [
+          0.0,
+          0.033
+        ],
+        "sending": [
+          0.0,
+          0.0
+        ],
+        "global": [
+          0.0,
+          0.0
+        ],
+        "local_gain": [
+          0.0,
+          0.0104
+        ]
+      },
+      "joint_active_ci_excludes_zero": true,
+      "cast_only_predicted_label": "no_rule",
+      "cast_only_status": "no_rule",
+      "cast_only_exact_match": true,
+      "cast_only_min_pair_sep": 4.475
+    }
+  ],
+  "null_battery": [
+    {
+      "null_run": 1,
+      "predicted_label": "no_rule",
+      "status": "no_rule",
+      "delta_bic_vs_null": 0.0,
+      "false_alarm": false
+    },
+    {
+      "null_run": 2,
+      "predicted_label": "no_rule",
+      "status": "no_rule",
+      "delta_bic_vs_null": 0.0,
+      "false_alarm": false
+    },
+    {
+      "null_run": 3,
+      "predicted_label": "no_rule",
+      "status": "no_rule",
+      "delta_bic_vs_null": 0.0,
+      "false_alarm": false
+    },
+    {
+      "null_run": 4,
+      "predicted_label": "no_rule",
+      "status": "no_rule",
+      "delta_bic_vs_null": 0.0,
+      "false_alarm": false
+    },
+    {
+      "null_run": 5,
+      "predicted_label": "no_rule",
+      "status": "no_rule",
+      "delta_bic_vs_null": 0.0,
+      "false_alarm": false
+    }
+  ],
+  "summary": {
+    "joint_3_cohort_exact_recovery": "9/10",
+    "joint_3_cohort_exact_count": 9,
+    "cast_only_exact_recovery": "8/10",
+    "cast_only_exact_count": 8,
+    "mean_weight_mae_joint": 0.0317,
+    "null_false_alarms_total": "0/6",
+    "null_false_alarm_count": 0,
+    "gate_exact_ge_9_of_10": true,
+    "gate_zero_false_alarms": true,
+    "gate_pass": true
+  }
+}

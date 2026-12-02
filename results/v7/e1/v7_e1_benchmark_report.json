@@ -1,0 +1,289 @@
+{
+  "stage": "V7-E1",
+  "n_rois": 24,
+  "seed": 202671,
+  "elapsed_sec": 1508.7,
+  "cases": [
+    {
+      "case_id": "v7_case_01",
+      "description": "Null (Frozen Brain)",
+      "true_model": "M0_Null",
+      "predicted_model_ebic": "M0_Null",
+      "predicted_model_bic": "M0_Null",
+      "exact_match": true,
+      "true_params": {
+        "eta": 0.0,
+        "beta": 0.0,
+        "gamma": 0.0,
+        "tau_theta": 56.0
+      },
+      "est_params": {
+        "eta": 0.0,
+        "beta": 0.0,
+        "gamma": 0.0,
+        "tau_theta": 56.0
+      },
+      "param_mae": 0.0,
+      "tau_within_octave": null,
+      "delta_chi2_vs_null": 0.0,
+      "lrt_M4_vs_M0": {
+        "delta_chi2": 0.0,
+        "df": 4,
+        "p_value": 1.0
+      }
+    },
+    {
+      "case_id": "v7_case_02",
+      "description": "Gain-Only",
+      "true_model": "M1_Gain_Only",
+      "predicted_model_ebic": "M1_Gain_Only",
+      "predicted_model_bic": "M1_Gain_Only",
+      "exact_match": true,
+      "true_params": {
+        "eta": 0.0,
+        "beta": 0.0,
+        "gamma": 0.25,
+        "tau_theta": 56.0
+      },
+      "est_params": {
+        "eta": 0.0,
+        "beta": 0.0,
+        "gamma": 0.2548,
+        "tau_theta": 56.0
+      },
+      "param_mae": 0.0016,
+      "tau_within_octave": null,
+      "delta_chi2_vs_null": 40092.573,
+      "lrt_M4_vs_M0": {
+        "delta_chi2": 40092.7159,
+        "df": 4,
+        "p_value": 0.0
+      }
+    },
+    {
+      "case_id": "v7_case_03",
+      "description": "BCM + Gain (tau=14d)",
+      "true_model": "M2_BCM_Gain",
+      "predicted_model_ebic": "M2_BCM_Gain",
+      "predicted_model_bic": "M2_BCM_Gain",
+      "exact_match": true,
+      "true_params": {
+        "eta": 0.35,
+        "beta": 0.0,
+        "gamma": 0.1,
+        "tau_theta": 14.0
+      },
+      "est_params": {
+        "eta": 0.3531,
+        "beta": 0.0,
+        "gamma": 0.1022,
+        "tau_theta": 13.7
+      },
+      "param_mae": 0.0018,
+      "tau_within_octave": true,
+      "delta_chi2_vs_null": 44980.894,
+      "lrt_M4_vs_M0": {
+        "delta_chi2": 44981.924,
+        "df": 4,
+        "p_value": 0.0
+      }
+    },
+    {
+      "case_id": "v7_case_04",
+      "description": "BCM + Gain (tau=56d)",
+      "true_model": "M2_BCM_Gain",
+      "predicted_model_ebic": "M2_BCM_Gain",
+      "predicted_model_bic": "M2_BCM_Gain",
+      "exact_match": true,
+      "true_params": {
+        "eta": 0.35,
+        "beta": 0.0,
+        "gamma": 0.1,
+        "tau_theta": 56.0
+      },
+      "est_params": {
+        "eta": 0.3469,
+        "beta": 0.0,
+        "gamma": 0.1002,
+        "tau_theta": 67.26
+      },
+      "param_mae": 0.0011,
+      "tau_within_octave": true,
+      "delta_chi2_vs_null": 19865.263,
+      "lrt_M4_vs_M0": {
+        "delta_chi2": 19865.2634,
+        "df": 4,
+        "p_value": 0.0
+      }
+    },
+    {
+      "case_id": "v7_case_05",
+      "description": "Het + Gain",
+      "true_model": "M3_Het_Gain",
+      "predicted_model_ebic": "M3_Het_Gain",
+      "predicted_model_bic": "M3_Het_Gain",
+      "exact_match": true,
+      "true_params": {
+        "eta": 0.0,
+        "beta": 0.35,
+        "gamma": 0.1,
+        "tau_theta": 56.0
+      },
+      "est_params": {
+        "eta": 0.0,
+        "beta": 0.3758,
+        "gamma": 0.1002,
+        "tau_theta": 56.0
+      },
+      "param_mae": 0.0087,
+      "tau_within_octave": null,
+      "delta_chi2_vs_null": 17721.901,
+      "lrt_M4_vs_M0": {
+        "delta_chi2": 17723.8901,
+        "df": 4,
+        "p_value": 0.0
+      }
+    },
+    {
+      "case_id": "v7_case_06",
+      "description": "Full Unified (tau=14d)",
+      "true_model": "M4_Full_Unified",
+      "predicted_model_ebic": "M4_Full_Unified",
+      "predicted_model_bic": "M4_Full_Unified",
+      "exact_match": true,
+      "true_params": {
+        "eta": 0.35,
+        "beta": 0.3,
+        "gamma": 0.1,
+        "tau_theta": 14.0
+      },
+      "est_params": {
+        "eta": 0.4017,
+        "beta": 0.3648,
+        "gamma": 0.0986,
+        "tau_theta": 13.43
+      },
+      "param_mae": 0.0393,
+      "tau_within_octave": true,
+      "delta_chi2_vs_null": 22928.294,
+      "lrt_M4_vs_M0": {
+        "delta_chi2": 22928.294,
+        "df": 4,
+        "p_value": 0.0
+      }
+    },
+    {
+      "case_id": "v7_case_07",
+      "description": "Full Unified (tau=56d)",
+      "true_model": "M4_Full_Unified",
+      "predicted_model_ebic": "M4_Full_Unified",
+      "predicted_model_bic": "M4_Full_Unified",
+      "exact_match": true,
+      "true_params": {
+        "eta": 0.35,
+        "beta": 0.3,
+        "gamma": 0.1,
+        "tau_theta": 56.0
+      },
+      "est_params": {
+        "eta": 0.3584,
+        "beta": 0.3167,
+        "gamma": 0.0998,
+        "tau_theta": 43.39
+      },
+      "param_mae": 0.0084,
+      "tau_within_octave": true,
+      "delta_chi2_vs_null": 25877.994,
+      "lrt_M4_vs_M0": {
+        "delta_chi2": 25877.9944,
+        "df": 4,
+        "p_value": 0.0
+      }
+    },
+    {
+      "case_id": "v7_case_08",
+      "description": "Full Unified (tau=120d, asym)",
+      "true_model": "M4_Full_Unified",
+      "predicted_model_ebic": "M4_Full_Unified",
+      "predicted_model_bic": "M4_Full_Unified",
+      "exact_match": true,
+      "true_params": {
+        "eta": 0.35,
+        "beta": 0.3,
+        "gamma": 0.1,
+        "tau_theta": 120.0
+      },
+      "est_params": {
+        "eta": 0.3355,
+        "beta": 0.2577,
+        "gamma": 0.0992,
+        "tau_theta": 134.96
+      },
+      "param_mae": 0.0192,
+      "tau_within_octave": true,
+      "delta_chi2_vs_null": 22952.793,
+      "lrt_M4_vs_M0": {
+        "delta_chi2": 22952.7933,
+        "df": 4,
+        "p_value": 0.0
+      }
+    }
+  ],
+  "null_battery": [
+    {
+      "null_run": 1,
+      "predicted_model_ebic": "M0_Null",
+      "predicted_model_bic": "M0_Null",
+      "m4_delta_chi2": 0.634,
+      "false_alarm": false
+    },
+    {
+      "null_run": 2,
+      "predicted_model_ebic": "M0_Null",
+      "predicted_model_bic": "M0_Null",
+      "m4_delta_chi2": 2.025,
+      "false_alarm": false
+    },
+    {
+      "null_run": 3,
+      "predicted_model_ebic": "M0_Null",
+      "predicted_model_bic": "M0_Null",
+      "m4_delta_chi2": 6.219,
+      "false_alarm": false
+    },
+    {
+      "null_run": 4,
+      "predicted_model_ebic": "M0_Null",
+      "predicted_model_bic": "M0_Null",
+      "m4_delta_chi2": 0.385,
+      "false_alarm": false
+    },
+    {
+      "null_run": 5,
+      "predicted_model_ebic": "M0_Null",
+      "predicted_model_bic": "M0_Null",
+      "m4_delta_chi2": 0.155,
+      "false_alarm": false
+    },
+    {
+      "null_run": 6,
+      "predicted_model_ebic": "M0_Null",
+      "predicted_model_bic": "M0_Null",
+      "m4_delta_chi2": 0.96,
+      "false_alarm": false
+    }
+  ],
+  "summary": {
+    "exact_nested_recovery": "8/8",
+    "exact_nested_count": 8,
+    "null_false_alarms": "0/6",
+    "null_false_alarm_count": 0,
+    "mean_param_mae": 0.01,
+    "bcm_tau_within_octave": "5/5",
+    "gate_exact_ge_7_of_8": true,
+    "gate_zero_null_fa_0_of_6": true,
+    "gate_mae_le_005": true,
+    "gate_tau_within_octave_all": true,
+    "gate_pass": true
+  }
+}

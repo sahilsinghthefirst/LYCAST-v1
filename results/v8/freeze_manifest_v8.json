@@ -1,0 +1,168 @@
+{
+  "version": "V8",
+  "frozen_utc": "2026-11-30T04:07:43.425935+00:00",
+  "locked_file_sha256": {
+    "src/brain_rewire/lyapunov/mou_cayley_smith.py": "607d70d5b9f97e6d6ae4f1f42b2e2a7337b17a470729250aefaa01b7a36efd25",
+    "src/brain_rewire/data/v8_ingest.py": "f8fdabd49a7a91f5af909675fd7cc099db2c86a3fbb589dffa9c9150900e0251",
+    "src/brain_rewire/plasticity/v8_operator.py": "31966eb094bbe6b5eccc04e7f760a31900086cefc1cf1be63d7a2066bf602fb7",
+    "src/brain_rewire/plasticity/v8_inversion.py": "5b35115382cefee263e2ac7b53ea309860d3b4e25c6dc2920040333cbae4cc90",
+    "src/brain_rewire/experiments/eval_v8.py": "55f865559ce440bbb36f875ddad4833733982ab64962cfc04a2c0e5d5262217a"
+  },
+  "prereg_operator_config": {
+    "tau_z_days": 0.041666666666666664,
+    "tau_c_days": 7.0,
+    "tau_g_days": 0.125,
+    "tau_theta_days": 56.0,
+    "r_min": 0.02,
+    "r_max": 2.5,
+    "g_min": 0.2,
+    "g_max": 4.5,
+    "clip_beta_r": 60.0,
+    "clip_beta_g": 60.0,
+    "active_gate_eps": 0.15,
+    "active_gate_ka": 25.0,
+    "active_gate_kc": 15.0,
+    "active_gate_dc": 0.02,
+    "hurwitz_margin": 0.05,
+    "u_ext_min": 0.05,
+    "active_substeps": 2,
+    "rest_geom_ratios": [
+      0.025,
+      0.05,
+      0.1,
+      0.225,
+      0.6
+    ],
+    "continuous_first_step_days": 0.04,
+    "continuous_growth_ratio": 1.22,
+    "continuous_max_substep_days": 1.0,
+    "max_exact_cycles": 7,
+    "max_days_per_macro": 3.0
+  },
+  "prereg_inversion_config": {
+    "eta_max": 4.0,
+    "alpha_max": 12.0,
+    "beta_max": 4.0,
+    "gamma_max": 4.0,
+    "lam_act_fixed": 0.0,
+    "max_nfev_per_start": 20,
+    "diff_step": 0.001,
+    "single_baseline_alff_floor": 0.05,
+    "redistr_channel_weight": 1.0,
+    "bic_min_penalty_per_param": 6.0,
+    "ebic_gamma": 0.5,
+    "min_active_param": 0.02,
+    "n_bootstrap": 1000,
+    "bootstrap_seed": 202685,
+    "n_workers": 12
+  },
+  "prereg_protocols": {
+    "primary_stim_physics": {
+      "mode": "linresp",
+      "formula": "Delta_x_lin = -J_0^{-1} b_stim"
+    },
+    "uniform_diagnostic_1": {
+      "mode": "direct",
+      "formula": "u_ext = max(1 + drv, 0.05)"
+    },
+    "joint7_cohorts": {
+      "names": [
+        "ds002766_cast",
+        "ds007022_training",
+        "scidata2025_rtms",
+        "ds006693_aOFC_cTBS",
+        "ds006693_pOFC_cTBS",
+        "ds005598_reward_motor",
+        "ds005598_visuomotor_rot"
+      ]
+    },
+    "joint11_extra_focal": {
+      "names": [
+        "ds008064_trd_rtms",
+        "ds001927_fro_1Hz_rTMS",
+        "ds001927_occ_1Hz_rTMS",
+        "ds001927_ctr_1Hz_rTMS"
+      ]
+    },
+    "global_boundary_separate": {
+      "name": "ds000201_sleep_deprivation",
+      "drive": -0.25,
+      "days": 1.0,
+      "active_obs": true
+    },
+    "heldout_untouched_external_triad": {
+      "ds003037_active_rtms": {
+        "days": 14.0,
+        "pulse_h": 0.5,
+        "kappa": 0.5,
+        "polarity": 1.0,
+        "focal_neuromod": true
+      },
+      "ds003037_sham_to_active_crossover": {
+        "days": 14.0,
+        "pulse_h": 0.5,
+        "kappa": 0.5,
+        "polarity": 1.0,
+        "focal_neuromod": true
+      },
+      "ds001408_active_nf": {
+        "pulse_h": 0.5,
+        "post_rest_h": 0.16666666666666666,
+        "kappa": 0.4,
+        "polarity": 1.0,
+        "focal_neuromod": true
+      },
+      "ds004021_visuomotor_adapt": {
+        "adapt_h": 0.75,
+        "washout_h": 0.5,
+        "overnight_h": 22.5,
+        "drive": 0.45,
+        "focal_neuromod": false
+      }
+    }
+  },
+  "v8_e0_gates_summary": {
+    "gate1_fixed_point_and_null": true,
+    "gate2_macro_cycle_convergence": true,
+    "gate3_patch1_vjp": true,
+    "gate4_hurwitz_spd_stress": true,
+    "all_v8_e0_gates_pass": true
+  },
+  "v8_e05_gates_summary": {
+    "check1_multiscale_responsiveness": true,
+    "check2_pulsed_resting_alff_hygiene": true,
+    "check3_26w_adaptation_redistribution": true,
+    "check4_post_cast_rebound": true,
+    "check5_linresp_and_rank5_jacobian": true,
+    "all_v8_e05_gates_pass": true
+  },
+  "v8_e1_gates_summary": {
+    "exact_nested_recovery": "8/8",
+    "exact_nested_count": 8,
+    "null_false_alarms": "0/6",
+    "null_false_alarm_count": 0,
+    "mean_param_mae_all_8": 0.0255,
+    "mean_param_mae_active_7": 0.0291,
+    "mean_param_mae_normalized": 0.0201,
+    "mean_rho_mae_directed_m5": 0.02,
+    "gate_exact_ge_7_of_8": true,
+    "gate_zero_null_fa_0_of_6": true,
+    "gate_mae_le_005": true,
+    "gate_rho_mae_le_015": true,
+    "gate_pass": true
+  },
+  "v8_e2_gates_summary": {
+    "n_arms_pass": "5/5",
+    "min_heldout_fc0_r": 0.9291,
+    "max_homotopic_mae": 0.0527,
+    "max_psd_clip_energy_frac": 0.0,
+    "all_strict_hurwitz": true,
+    "all_v8_e2_gates_pass": true
+  },
+  "reused_baselines_read_only": [
+    "results/v4/e2/adapters/",
+    "results/v6/e2/adapters/",
+    "results/v7/e2/adapters/"
+  ],
+  "v8_external_baselines_frozen": "results/v8/e2/adapters/"
+}

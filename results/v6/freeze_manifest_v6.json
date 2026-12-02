@@ -1,0 +1,97 @@
+{
+  "version": "V6",
+  "frozen_utc": "2026-11-29T16:54:48.630043+00:00",
+  "locked_file_sha256": {
+    "src/brain_rewire/lyapunov/mou_cayley_smith.py": "607d70d5b9f97e6d6ae4f1f42b2e2a7337b17a470729250aefaa01b7a36efd25",
+    "src/brain_rewire/data/v6_ingest.py": "c416ae5b3ff417891c7f2463ce6dd4d4a4c3da37daa1eda678c6ed74f820dfd4",
+    "src/brain_rewire/plasticity/v6_operator.py": "5634091514fbadc334b00e817f14b3c24552f45ce31c950fbac4dbd7c8429d89",
+    "src/brain_rewire/plasticity/v6_inversion.py": "8bf6642d56ea02d08e72077a6971a845d9b3e6e1036b4f4b29bb5a832edcdd73",
+    "src/brain_rewire/experiments/eval_v6.py": "b97a0b775a696f5c4805a33f8ed9fdc118d177fc5c8fd9c9b1bcacd093cf91b4"
+  },
+  "prereg_operator_config": {
+    "eta": 0.28,
+    "lam_pass": 0.14,
+    "lam_active": 0.35,
+    "tau_theta": 28.0,
+    "bcm_power": 2.0,
+    "kappa": 0.22,
+    "mu": 0.18,
+    "tau_use": 0.01,
+    "dt_day": 1.0,
+    "max_substep_days": 5.0,
+    "r_min": 0.02,
+    "r_max": 2.2,
+    "g_min": 0.5,
+    "g_max": 1.8,
+    "clip_beta_r": 40.0,
+    "clip_beta_g": 80.0,
+    "active_gate_eps": 0.15,
+    "active_gate_ku": 25.0,
+    "active_gate_kr": 15.0,
+    "active_gate_dr": 0.02,
+    "hurwitz_margin": 0.05
+  },
+  "prereg_inversion_config": {
+    "tau_theta_grid": [
+      7.0,
+      14.0,
+      28.0,
+      56.0
+    ],
+    "w_max": 2.5,
+    "max_gn_iters": 6,
+    "gn_damping": 0.0001,
+    "fd_eps": 0.001,
+    "n_refine_other_tau": 5,
+    "single_baseline_alff_floor": 0.05,
+    "redistr_channel_weight": 1.0,
+    "bic_min_penalty_per_param": 9.0,
+    "bic_ebic_gamma": 0.5,
+    "delta_bic_tie": 2.0,
+    "min_pair_sep_threshold": 2.0,
+    "min_active_weight": 0.12,
+    "n_bootstrap": 1000,
+    "bootstrap_seed": 202665
+  },
+  "prereg_drives": {
+    "ds002766_cast": -0.65,
+    "ds007022_training": 0.3,
+    "scidata2025_rtms": 0.45,
+    "ds006693_aOFC_cTBS": -0.55,
+    "ds006693_pOFC_cTBS": -0.55,
+    "ds005598_reward_motor": 0.4,
+    "ds005598_visuomotor_rot": 0.4
+  },
+  "v6_e0_gates_summary": {
+    "baseline_fixed_point_pass": true,
+    "adjoint_vjp_le_1e7_pass": true,
+    "hurwitz_stability_7tr_pass": true,
+    "joint7_t4_full_rank_all_pairs_ge_2p5_pass": true,
+    "bids_ingestion_baseline_qc_pass": true,
+    "all_v6_e0_gates_pass": true
+  },
+  "v6_e1_gates_summary": {
+    "joint_7_cohort_exact_recovery": "10/10",
+    "joint_7_cohort_exact_count": 10,
+    "joint_3_cohort_exact_recovery": "9/10",
+    "joint_3_cohort_exact_count": 9,
+    "joint_7_extra_fp_rule_cases": 0,
+    "mean_weight_mae_joint7": 0.0274,
+    "null_false_alarms_total": "0/6",
+    "null_false_alarm_count": 0,
+    "bcm_tau_exact_recovery": "3/6",
+    "bcm_tau_within_octave": "5/6",
+    "gate_support_ge_9_of_10": true,
+    "gate_zero_false_alarms_0_of_6": true,
+    "gate_weight_mae_le_004": true,
+    "gate_tau_regime_pass": true,
+    "gate_pass": true
+  },
+  "v6_e2_gates_summary": {
+    "ds005598_all_arms_pass": true,
+    "ds006693_all_arms_pass": true,
+    "all_v6_e2_gates_pass": true
+  },
+  "v4_baselines_reused_read_only": "results/v4/e2/adapters/",
+  "v6_baselines_frozen": "results/v6/e2/adapters/"
+}

@@ -1,0 +1,289 @@
+{
+  "version": "LYCAST v9.0",
+  "elapsed_sec": 28.9,
+  "op_config": {
+    "tau_z_days": 0.041666666666666664,
+    "tau_c_days": 7.0,
+    "tau_g_days": 0.125,
+    "tau_theta_days": 56.0,
+    "coupling_mode": "hybrid",
+    "hybrid_additive_weight": 0.5,
+    "noise_invariant_sw": true,
+    "bcm_mode": "log_weber",
+    "delta_bound": 0.8,
+    "capture_bound_cb": 0.2,
+    "capture_eps": 0.0001,
+    "lam_rec": 1.0,
+    "g_min": 0.2,
+    "g_max": 4.5,
+    "hurwitz_margin": 0.05,
+    "u_ext_min": 0.05,
+    "gate_bcm_by_drive": false,
+    "active_substeps": 2,
+    "rest_geom_ratios": [
+      0.025,
+      0.05,
+      0.1,
+      0.225,
+      0.6
+    ],
+    "continuous_first_step_days": 0.04,
+    "continuous_growth_ratio": 1.25,
+    "continuous_max_substep_days": 1.0,
+    "max_exact_cycles": 7,
+    "max_days_per_macro": 10.0
+  },
+  "gate_a_all_pass": true,
+  "gate_a1": {
+    "pass": true,
+    "fixed_point_err": 0.0,
+    "null_invariance_err": 0.0,
+    "vjp_rel_errs": {
+      "eta": 3.32e-10,
+      "alpha": 3.668e-09,
+      "beta": 3.428e-09,
+      "gamma": 2.204e-08,
+      "rho": 2.675e-10
+    },
+    "max_vjp_rel_err": 2.204e-08,
+    "projective_182d_max_err": 4.126e-06,
+    "stress_regimes": [
+      {
+        "regime": "EEG_5ms",
+        "dt_sec": 0.005,
+        "ok": true,
+        "worst_max_real_eig": -6.8004,
+        "worst_min_sigma_eig": 0.18426,
+        "max_abs_c": 0.18985
+      },
+      {
+        "regime": "EEG_10ms",
+        "dt_sec": 0.01,
+        "ok": true,
+        "worst_max_real_eig": -6.8004,
+        "worst_min_sigma_eig": 0.18426,
+        "max_abs_c": 0.18985
+      },
+      {
+        "regime": "fMRI_1.25s",
+        "dt_sec": 1.25,
+        "ok": true,
+        "worst_max_real_eig": -0.46728,
+        "worst_min_sigma_eig": 0.334318,
+        "max_abs_c": 0.19473
+      },
+      {
+        "regime": "fMRI_3.0s",
+        "dt_sec": 3.0,
+        "ok": true,
+        "worst_max_real_eig": -0.46728,
+        "worst_min_sigma_eig": 0.334318,
+        "max_abs_c": 0.19473
+      }
+    ]
+  },
+  "gate_a2": {
+    "pass": true,
+    "horizons": {
+      "20min_acute": {
+        "max_abs_dfc0": 0.05876,
+        "max_abs_c": 0.00117,
+        "pass_ge_0p005": true
+      },
+      "1h_learning": {
+        "max_abs_dfc0": 0.1669,
+        "max_abs_c": 0.0117,
+        "pass_ge_0p005": true
+      },
+      "7d_pulsed": {
+        "max_abs_dfc0": 0.00842,
+        "max_abs_c": 0.02047,
+        "pass_ge_0p005": true
+      },
+      "14d_cast": {
+        "max_abs_dfc0": 0.15855,
+        "max_abs_c": 0.17736,
+        "pass_ge_0p005": true
+      },
+      "182d_pulsed": {
+        "max_abs_dfc0": 0.032,
+        "max_abs_c": 0.05217,
+        "pass_ge_0p005": true
+      }
+    },
+    "stress_365d_continuous_max_abs_c": 0.1988,
+    "stress_365d_pulsed_max_abs_c": 0.199,
+    "capture_bound_cb": 0.2,
+    "clinical_sham_drift": 0.0
+  },
+  "gate_a3": {
+    "pass": true,
+    "null_false_alarms": "0/6",
+    "null_details": [
+      {
+        "seed_idx": 0,
+        "winner_ebic": "M0_RTM",
+        "fa": false
+      },
+      {
+        "seed_idx": 1,
+        "winner_ebic": "M0_RTM",
+        "fa": false
+      },
+      {
+        "seed_idx": 2,
+        "winner_ebic": "M0_RTM",
+        "fa": false
+      },
+      {
+        "seed_idx": 3,
+        "winner_ebic": "M0_RTM",
+        "fa": false
+      },
+      {
+        "seed_idx": 4,
+        "winner_ebic": "M0_RTM",
+        "fa": false
+      },
+      {
+        "seed_idx": 5,
+        "winner_ebic": "M0_RTM",
+        "fa": false
+      }
+    ],
+    "blind_recovery_score": "8/8",
+    "fmri_m3_param_mae": 0.0049,
+    "eeg_10ms_m3_param_mae": 0.02457,
+    "eeg_baseline_fit": {
+      "n_channels": 16,
+      "dt_sec": 0.01,
+      "r_half": 0.901,
+      "rho_s": 0.9479,
+      "fc0_fit_r": 1.0,
+      "psd_clip_energy_frac": 0.0,
+      "max_real_eig_J0": -6.883
+    },
+    "scenarios": [
+      {
+        "scenario": "M0_RTM_clean",
+        "expected": "M0_RTM",
+        "winner_ebic": "M0_RTM",
+        "correct": true,
+        "param_mae": 0.0,
+        "fitted_params": {
+          "eta": 0.0,
+          "alpha": 0.0,
+          "beta": 0.0,
+          "gamma": 0.0,
+          "rho": 0.5
+        },
+        "d_ebic_m3_vs_lin2r": 0.093
+      },
+      {
+        "scenario": "M1_Gain_Only",
+        "expected": "M1_Gain_Only",
+        "winner_ebic": "M1_Gain_Only",
+        "correct": true,
+        "param_mae": 0.005,
+        "fitted_params": {
+          "eta": 0.0,
+          "alpha": 0.0,
+          "beta": 0.0,
+          "gamma": 1.595,
+          "rho": 0.5
+        },
+        "d_ebic_m3_vs_lin2r": 6898.103
+      },
+      {
+        "scenario": "M2_Fast_Tag",
+        "expected": "M2_Fast_Tag",
+        "winner_ebic": "M2_Fast_Tag",
+        "correct": true,
+        "param_mae": 0.00151,
+        "fitted_params": {
+          "eta": 1.8012,
+          "alpha": 0.0,
+          "beta": 0.0,
+          "gamma": 0.9018,
+          "rho": 0.5
+        },
+        "d_ebic_m3_vs_lin2r": 153113.893
+      },
+      {
+        "scenario": "M3_STC_Core_fMRI",
+        "expected": "M3_STC_Core",
+        "winner_ebic": "M3_STC_Core",
+        "correct": true,
+        "param_mae": 0.0049,
+        "fitted_params": {
+          "eta": 1.4049,
+          "alpha": 3.1946,
+          "beta": 0.0,
+          "gamma": 0.8044,
+          "rho": 0.5
+        },
+        "d_ebic_m3_vs_lin2r": 164254.198
+      },
+      {
+        "scenario": "M3_STC_Core_EEG_10ms",
+        "expected": "M3_STC_Core",
+        "winner_ebic": "M3_STC_Core",
+        "correct": true,
+        "param_mae": 0.02457,
+        "fitted_params": {
+          "eta": 1.4053,
+          "alpha": 3.2574,
+          "beta": 0.0,
+          "gamma": 0.8109,
+          "rho": 0.5
+        },
+        "d_ebic_m3_vs_lin2r": 30303.932
+      },
+      {
+        "scenario": "M4_Unified_Sym_STC",
+        "expected": "M4_Unified_Sym_STC",
+        "winner_ebic": "M4_Unified_Sym_STC",
+        "correct": true,
+        "param_mae": 0.02514,
+        "fitted_params": {
+          "eta": 1.3953,
+          "alpha": 2.9244,
+          "beta": 1.1867,
+          "gamma": 0.793,
+          "rho": 0.5
+        },
+        "d_ebic_m3_vs_lin2r": 54190.786
+      },
+      {
+        "scenario": "M5_Unified_Directed_STC",
+        "expected": "M5_Unified_Directed_STC",
+        "winner_ebic": "M5_Unified_Directed_STC",
+        "correct": true,
+        "param_mae": 0.00606,
+        "fitted_params": {
+          "eta": 1.4013,
+          "alpha": 2.9805,
+          "beta": 1.091,
+          "gamma": 0.7998,
+          "rho": 0.8497
+        },
+        "d_ebic_m3_vs_lin2r": 334711.685
+      },
+      {
+        "scenario": "M_Lin2R_truth",
+        "expected": "M_Lin2R",
+        "winner_ebic": "M_Lin2R",
+        "correct": true,
+        "param_mae": 0.00504,
+        "fitted_params": {
+          "eta": 1.4035,
+          "alpha": 3.1928,
+          "beta": 0.0,
+          "gamma": 0.7955,
+          "rho": 0.5
+        },
+        "d_ebic_m3_vs_lin2r": -605556.701
+      }
+    ]
+  }
+}

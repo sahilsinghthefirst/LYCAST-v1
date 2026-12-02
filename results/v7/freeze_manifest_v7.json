@@ -1,0 +1,118 @@
+{
+  "version": "V7",
+  "frozen_utc": "2026-11-29T21:46:56.611099+00:00",
+  "locked_file_sha256": {
+    "src/brain_rewire/lyapunov/mou_cayley_smith.py": "607d70d5b9f97e6d6ae4f1f42b2e2a7337b17a470729250aefaa01b7a36efd25",
+    "src/brain_rewire/data/v7_ingest.py": "19363f8436b189b088b0552258238995102e0067a6fcb3677db62242cae7f8bd",
+    "src/brain_rewire/plasticity/v7_operator.py": "54b020ecae23245c0ec94af4c0de679cbc2ce2c25952177e5677680cf73648c6",
+    "src/brain_rewire/plasticity/v7_inversion.py": "260cd26dbf8d2f4116261e9bc7cf027ea8eb7700af43a4e7294c7055d14b6079",
+    "src/brain_rewire/experiments/eval_v7.py": "94925bfe342a7cf413f1d1f40c21de9a903daf5d1bfb83c9ac17806fcaffc7fa"
+  },
+  "prereg_operator_config": {
+    "r_min": 0.02,
+    "r_max": 2.5,
+    "g_min": 0.15,
+    "g_max": 4.5,
+    "clip_beta_r": 60.0,
+    "clip_beta_g": 60.0,
+    "active_gate_eps": 0.15,
+    "active_gate_ka": 25.0,
+    "active_gate_kr": 15.0,
+    "active_gate_dr": 0.02,
+    "hurwitz_margin": 0.05,
+    "u_ext_min": 0.05,
+    "log_first_step_days": 0.06,
+    "log_growth_ratio": 1.14,
+    "max_substep_days": 2.0,
+    "min_substeps_per_segment": 1
+  },
+  "prereg_inversion_config": {
+    "eta_max": 1.5,
+    "beta_max": 1.5,
+    "gamma_max": 1.5,
+    "tau_min_days": 3.0,
+    "tau_max_days": 365.0,
+    "lam_pass_fixed": 0.14,
+    "lam_act_fixed": 0.35,
+    "tau_init_grid": [
+      14.0,
+      56.0,
+      140.0
+    ],
+    "max_nfev_per_start": 28,
+    "diff_step": 0.001,
+    "single_baseline_alff_floor": 0.05,
+    "redistr_channel_weight": 1.0,
+    "bic_min_penalty_per_param": 6.0,
+    "ebic_gamma": 0.5,
+    "min_active_param": 0.02,
+    "n_bootstrap": 1000,
+    "bootstrap_seed": 202675
+  },
+  "prereg_external_specs": {
+    "ds008064_trd_rtms": {
+      "drive_amplitude": 0.45,
+      "duration_days": 42.0,
+      "has_active_obs_drive": false
+    },
+    "ds001927_fro_1Hz_rTMS": {
+      "drive_amplitude": -0.55,
+      "duration_days": 0.0208,
+      "has_active_obs_drive": false
+    },
+    "ds001927_occ_1Hz_rTMS": {
+      "drive_amplitude": -0.55,
+      "duration_days": 0.0208,
+      "has_active_obs_drive": false
+    },
+    "ds001927_ctr_1Hz_rTMS": {
+      "drive_amplitude": -0.55,
+      "duration_days": 0.0208,
+      "has_active_obs_drive": false
+    },
+    "ds000201_sleep_deprivation": {
+      "drive_amplitude": -0.25,
+      "duration_days": 1.0,
+      "has_active_obs_drive": true
+    },
+    "ds004101_neurofeedback": {
+      "status": "EXCLUDED_PRE_FREEZE_AT_V7_E2",
+      "reason": "Optional supplementary cohort failed baseline-only split-half reliability gate (n=6, 529 half-scan frames, FC0 r=0.7480 < 0.85); post scans never opened."
+    }
+  },
+  "v7_e0_gates_summary": {
+    "gate1_fixed_point_null_pass": true,
+    "gate2_rk2_convergence_pass": true,
+    "gate3_patch1_vjp_pass": true,
+    "gate4_26w_closed_loop_pass": true,
+    "gate5_hurwitz_cond_pass": true,
+    "gate6_external_qc_pass": true,
+    "all_v7_e0_gates_pass": true
+  },
+  "v7_e1_gates_summary": {
+    "exact_nested_recovery": "8/8",
+    "exact_nested_count": 8,
+    "null_false_alarms": "0/6",
+    "null_false_alarm_count": 0,
+    "mean_param_mae": 0.01,
+    "bcm_tau_within_octave": "5/5",
+    "gate_exact_ge_7_of_8": true,
+    "gate_zero_null_fa_0_of_6": true,
+    "gate_mae_le_005": true,
+    "gate_tau_within_octave_all": true,
+    "gate_pass": true
+  },
+  "v7_e2_gates_summary": {
+    "n_arms_pass": "5/5",
+    "n_primary_spec_arms_pass": "5/5",
+    "excluded_pre_freeze": [
+      "ds004101/neurofeedback"
+    ],
+    "all_v7_e2_gates_pass": true
+  },
+  "reused_baselines_read_only": [
+    "results/v4/e2/adapters/",
+    "results/v6/e2/adapters/"
+  ],
+  "v7_external_baselines_frozen": "results/v7/e2/adapters/"
+}

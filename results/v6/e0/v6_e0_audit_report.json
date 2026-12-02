@@ -1,0 +1,437 @@
+{
+  "stage": "V6-E0",
+  "gate1_baseline_fixed_point": {
+    "max_connection_drive_at_baseline": 2.22e-16,
+    "max_phi_at_baseline": 0.0,
+    "max_abs_dR_minutes_to_months": 4.441e-15,
+    "max_abs_dg_minutes_to_months": 2.22e-15,
+    "max_abs_dtheta_M_minutes_to_months": 1.221e-15,
+    "max_abs_du_minutes_to_months": 4.33e-15,
+    "gate_pass": true
+  },
+  "gate2_adjoint_vjp_check": {
+    "n_regions": 16,
+    "includes_inhibitory_ctbs_and_ccpas_pair_mask": true,
+    "per_parameter_rel_err": {
+      "bcm_prod": {
+        "vjp": -0.2291199211,
+        "fd": -0.2291199213,
+        "rel_err": 1.176e-09
+      },
+      "bcm_recv": {
+        "vjp": -0.1336016889,
+        "fd": -0.133601689,
+        "rel_err": 1.097e-09
+      },
+      "bcm_send": {
+        "vjp": -0.1278931485,
+        "fd": -0.1278931489,
+        "rel_err": 2.604e-09
+      },
+      "het_norm": {
+        "vjp": 0.2478607806,
+        "fd": 0.2478607805,
+        "rel_err": 3.411e-10
+      },
+      "local_gain": {
+        "vjp": 0.4177347402,
+        "fd": 0.4177347401,
+        "rel_err": 1.513e-10
+      },
+      "tau_theta": {
+        "vjp": -0.0017812487,
+        "fd": -0.0017812487,
+        "rel_err": 4.108e-09
+      },
+      "eta": {
+        "vjp": -0.3548278602,
+        "fd": -0.3548278601,
+        "rel_err": 2.261e-10
+      },
+      "lam_pass": {
+        "vjp": 0.2742740989,
+        "fd": 0.2742740988,
+        "rel_err": 4.664e-10
+      },
+      "lam_active": {
+        "vjp": 0.0024367965,
+        "fd": 0.0024367965,
+        "rel_err": 5.768e-09
+      },
+      "kappa": {
+        "vjp": 1.2342162779,
+        "fd": 1.2342162777,
+        "rel_err": 1.12e-10
+      },
+      "mu": {
+        "vjp": -0.3440529747,
+        "fd": -0.3440529748,
+        "rel_err": 2.847e-10
+      }
+    },
+    "max_rel_err": 5.768e-09,
+    "gate_pass_le_1e7": true
+  },
+  "gate3_hurwitz_stability_stress": {
+    "trs_tested_sec": [
+      0.555,
+      1.1,
+      1.41,
+      1.486,
+      1.5,
+      2.0,
+      2.2
+    ],
+    "scenarios": {
+      "acute_30m_ccpas_TR0.555s": {
+        "tr_sec": 0.555,
+        "n_steps": 4,
+        "total_duration_days": 1.08,
+        "max_real_eig_J": -0.60533,
+        "min_eig_Sigma": 0.1767,
+        "R_range": [
+          0.9925,
+          1.0622
+        ],
+        "all_finite": true,
+        "pass": true
+      },
+      "acute_ctbs_TR1.486s": {
+        "tr_sec": 1.486,
+        "n_steps": 4,
+        "total_duration_days": 3.04,
+        "max_real_eig_J": -0.60057,
+        "min_eig_Sigma": 0.06107,
+        "R_range": [
+          0.8055,
+          1.7549
+        ],
+        "all_finite": true,
+        "pass": true
+      },
+      "acute_ctbs_TR1.500s": {
+        "tr_sec": 1.5,
+        "n_steps": 4,
+        "total_duration_days": 3.04,
+        "max_real_eig_J": -0.60978,
+        "min_eig_Sigma": 0.06107,
+        "R_range": [
+          0.907,
+          1.3632
+        ],
+        "all_finite": true,
+        "pass": true
+      },
+      "extreme_3x_rtms_TR2.000s": {
+        "tr_sec": 2.0,
+        "n_steps": 10,
+        "total_duration_days": 10.0,
+        "max_real_eig_J": -0.59206,
+        "min_eig_Sigma": 0.1186,
+        "R_range": [
+          0.02,
+          2.0164
+        ],
+        "all_finite": true,
+        "pass": true
+      },
+      "severe_80pct_disuse_TR1.100s": {
+        "tr_sec": 1.1,
+        "n_steps": 24,
+        "total_duration_days": 24.0,
+        "max_real_eig_J": -0.39801,
+        "min_eig_Sigma": 0.05484,
+        "R_range": [
+          0.4003,
+          2.0031
+        ],
+        "all_finite": true,
+        "pass": true
+      },
+      "severe_80pct_disuse_TR2.200s": {
+        "tr_sec": 2.2,
+        "n_steps": 24,
+        "total_duration_days": 24.0,
+        "max_real_eig_J": -0.42892,
+        "min_eig_Sigma": 0.05484,
+        "R_range": [
+          0.708,
+          1.6489
+        ],
+        "all_finite": true,
+        "pass": true
+      },
+      "long_horizon_26w_TR1.410s": {
+        "tr_sec": 1.41,
+        "n_steps": 196,
+        "total_duration_days": 196.0,
+        "max_real_eig_J": -0.44981,
+        "min_eig_Sigma": 0.1528,
+        "R_range": [
+          0.2282,
+          1.7818
+        ],
+        "all_finite": true,
+        "pass": true
+      }
+    },
+    "zero_stability_violations": true,
+    "gate_pass": true
+  },
+  "gate4_7cohort_t4_conditioning": {
+    "basis_rules": [
+      "bcm_prod",
+      "bcm_recv",
+      "bcm_send",
+      "het_norm",
+      "local_gain"
+    ],
+    "n_regions": 64,
+    "noise_floor": 0.05,
+    "protocols": {
+      "cast_only": {
+        "n_cohorts": 1,
+        "singular_values_5": [
+          18.5331,
+          5.0123,
+          1.3753,
+          0.7339,
+          0.4099
+        ],
+        "sigma_5": 0.4099,
+        "rank": 5,
+        "condition_number_s1_s5": 45.22,
+        "min_pair_sep": 0.795,
+        "worst_pair": "bcm_prod_vs_bcm_recv",
+        "n_pairs_ge_2p5": 3,
+        "all_10_pair_seps": {
+          "bcm_prod_vs_bcm_recv": 0.795,
+          "bcm_prod_vs_bcm_send": 1.34,
+          "bcm_prod_vs_het_norm": 2.359,
+          "bcm_prod_vs_local_gain": 2.359,
+          "bcm_recv_vs_bcm_send": 1.131,
+          "bcm_recv_vs_het_norm": 2.608,
+          "bcm_recv_vs_local_gain": 2.608,
+          "bcm_send_vs_het_norm": 1.536,
+          "bcm_send_vs_local_gain": 1.536,
+          "het_norm_vs_local_gain": 3.835
+        }
+      },
+      "v5_joint_3": {
+        "n_cohorts": 3,
+        "singular_values_5": [
+          26.9689,
+          9.9147,
+          4.3089,
+          2.2704,
+          1.1551
+        ],
+        "sigma_5": 1.1551,
+        "rank": 5,
+        "condition_number_s1_s5": 23.35,
+        "min_pair_sep": 2.003,
+        "worst_pair": "bcm_prod_vs_bcm_send",
+        "n_pairs_ge_2p5": 8,
+        "all_10_pair_seps": {
+          "bcm_prod_vs_bcm_recv": 2.232,
+          "bcm_prod_vs_bcm_send": 2.003,
+          "bcm_prod_vs_het_norm": 4.362,
+          "bcm_prod_vs_local_gain": 8.035,
+          "bcm_recv_vs_bcm_send": 3.089,
+          "bcm_recv_vs_het_norm": 4.362,
+          "bcm_recv_vs_local_gain": 4.702,
+          "bcm_send_vs_het_norm": 4.362,
+          "bcm_send_vs_local_gain": 4.398,
+          "het_norm_vs_local_gain": 4.188
+        }
+      },
+      "v6_joint_7": {
+        "n_cohorts": 7,
+        "singular_values_5": [
+          33.4096,
+          15.4433,
+          4.6509,
+          3.6075,
+          1.4279
+        ],
+        "sigma_5": 1.4279,
+        "rank": 5,
+        "condition_number_s1_s5": 23.4,
+        "min_pair_sep": 2.78,
+        "worst_pair": "bcm_prod_vs_bcm_send",
+        "n_pairs_ge_2p5": 10,
+        "all_10_pair_seps": {
+          "bcm_prod_vs_bcm_recv": 3.252,
+          "bcm_prod_vs_bcm_send": 2.78,
+          "bcm_prod_vs_het_norm": 4.722,
+          "bcm_prod_vs_local_gain": 12.812,
+          "bcm_recv_vs_bcm_send": 4.788,
+          "bcm_recv_vs_het_norm": 4.722,
+          "bcm_recv_vs_local_gain": 6.586,
+          "bcm_send_vs_het_norm": 4.722,
+          "bcm_send_vs_local_gain": 7.052,
+          "het_norm_vs_local_gain": 4.574
+        }
+      },
+      "v6_joint_7_plus_ccpas_synth": {
+        "n_cohorts": 8,
+        "singular_values_5": [
+          33.9679,
+          17.107,
+          4.7397,
+          3.9517,
+          1.48
+        ],
+        "sigma_5": 1.48,
+        "rank": 5,
+        "condition_number_s1_s5": 22.95,
+        "min_pair_sep": 3.04,
+        "worst_pair": "bcm_prod_vs_bcm_send",
+        "n_pairs_ge_2p5": 10,
+        "all_10_pair_seps": {
+          "bcm_prod_vs_bcm_recv": 3.539,
+          "bcm_prod_vs_bcm_send": 3.04,
+          "bcm_prod_vs_het_norm": 4.76,
+          "bcm_prod_vs_local_gain": 14.256,
+          "bcm_recv_vs_bcm_send": 5.275,
+          "bcm_recv_vs_het_norm": 4.76,
+          "bcm_recv_vs_local_gain": 7.235,
+          "bcm_send_vs_het_norm": 4.76,
+          "bcm_send_vs_local_gain": 7.818,
+          "het_norm_vs_local_gain": 4.612
+        }
+      }
+    },
+    "sigma_5_lift_v6_vs_cast_only": 3.484,
+    "sigma_5_lift_v6_vs_v5_joint3": 1.236,
+    "gate_full_rank_5": true,
+    "gate_all_10_pairs_ge_2p5": true,
+    "gate_sigma5_lift_over_v5": true,
+    "gate_pass": true
+  },
+  "gate5_bids_ingestion_baseline_qc": {
+    "status": "COMPLETE",
+    "bids_audit_4_datasets": {
+      "ds006693": {
+        "status": "INCLUDED",
+        "paradigm": "Network-targeted inhibitory cTBS (aOFC vs pOFC) + double-blind sham cTBS (SS)",
+        "has_fmriprep_derivatives": false,
+        "preprocessing_pipeline": "Pure-Python N4-lite 12-DOF EPI->MNI + 6-DOF rigid + optimal 2-echo T2* (TE=14.60,39.04ms) + aCompCor + bandpass",
+        "tr_sec": 1.5,
+        "echo_tes_ms": [
+          14.6,
+          39.04,
+          63.48
+        ],
+        "n_s3_keys": 2101,
+        "n_participants_tsv": 48,
+        "n_aOFC": 23,
+        "n_pOFC": 25,
+        "n_participants_with_baseline_D0": 46,
+        "excluded_missing_baseline_D0": [
+          "sub-47",
+          "sub-48"
+        ],
+        "n_multiecho_sessions_on_s3": 332,
+        "roles": [
+          "Cohort 4: ds006693_aOFC_cTBS (inhibitory)",
+          "Cohort 5: ds006693_pOFC_cTBS (inhibitory)",
+          "Control 3: ds006693_sham_cTBS (SS block, V6-E5)"
+        ]
+      },
+      "ds005598": {
+        "status": "INCLUDED",
+        "paradigm": "Acute reward-based motor learning (ses-01) & visuomotor rotation adaptation (ses-02)",
+        "has_fmriprep_derivatives": false,
+        "preprocessing_pipeline": "Pure-Python N4-lite 12-DOF EPI->MNI + 6-DOF rigid + aCompCor + bandpass",
+        "tr_sec": 2.0,
+        "n_s3_keys": 901,
+        "n_participants_tsv": 46,
+        "n_participants_exclude_0": 39,
+        "excluded_by_bids_participants_tsv": [
+          "sub-05",
+          "sub-22",
+          "sub-27",
+          "sub-34",
+          "sub-39",
+          "sub-42",
+          "sub-43"
+        ],
+        "excluded_missing_bold_on_s3": [
+          "sub-23"
+        ],
+        "n_usable_participants": 38,
+        "n_usable_bold_scans": 265,
+        "roles": [
+          "Cohort 6: ds005598_reward_motor (excitatory learning)",
+          "Cohort 7: ds005598_visuomotor_rot (excitatory adaptation)"
+        ]
+      },
+      "ds004024": {
+        "status": "EXCLUDED_GRACEFUL_FAILURE",
+        "reason": "NO_LONGITUDINAL_BOLD_ON_S3: Only a single baseline MRI session (`ses-mri`) exists per subject; pre/post ccPAS measurements are TMS-EEG only (0 post-ccPAS fMRI scans).",
+        "n_s3_keys": 3144,
+        "n_nifti_files": 30,
+        "n_bold_files": 10,
+        "unique_mri_sessions": [
+          "ses-mri"
+        ],
+        "synthetic_validation_retained": true,
+        "note": "Pair-specific ccPAS Hebbian STDP drive interface (`pair_boost_mask`) is validated in V6-E0 & V6-E1 synthetic suites; zero real scans fabricated."
+      },
+      "ds008174": {
+        "status": "EXCLUDED_GRACEFUL_FAILURE",
+        "reason": "BLINDED_RANDOMIZATION_KEY_OMITTED_ON_S3: Longitudinal rest scans (`ses-01..04`) exist, but active-vs-sham session assignment is omitted from public OpenNeuro v1.0.0 (`participants.tsv` contains only demographic columns; JSON sidecars & README contain no unblinding key). Under strict anti-leakage hygiene, labels are never guessed from BOLD.",
+        "n_s3_keys": 243,
+        "n_bold_files": 80,
+        "participants_tsv_columns": [
+          "participant_id",
+          "age",
+          "sex"
+        ],
+        "replacement_inhibitory_ctbs_and_sham_source": "ds006693 provides 100% explicitly BIDS-labeled active inhibitory cTBS (`aOFC` n=23, `pOFC` n=25) AND double-blind sham cTBS (`SS` block, n=46)."
+      }
+    },
+    "ds005598_baseline_qc": {
+      "n_subjects_processed": 37,
+      "n_subjects_qc_pass": 36,
+      "total_scans": 258,
+      "mean_reg_ncc_mni": 0.8422,
+      "min_reg_ncc_mni": 0.7793,
+      "mean_reg_ncc_within": 0.972,
+      "max_empty_parcels_baseline": 0,
+      "qc_pass": true
+    },
+    "ds006693_baseline_qc": {
+      "multiecho_method": "Posse/Kundu voxelwise optimal T2*-weighted combination across echoes [1, 2] (TE=[14.6, 39.04] ms)",
+      "n_subjects_processed": 46,
+      "n_subjects_qc_pass": 44,
+      "n_aOFC_qc_pass": 21,
+      "n_pOFC_qc_pass": 23,
+      "total_sessions": 275,
+      "total_echo_volumes_combined": 550,
+      "mean_reg_ncc_mni": 0.8362,
+      "min_reg_ncc_mni": 0.6978,
+      "mean_reg_ncc_within": 0.8973,
+      "mean_cortical_t2star_ms": 52.88,
+      "max_empty_parcels_baseline": 5,
+      "qc_pass": true
+    },
+    "atlas_scan_totals": {
+      "v4_v5_reused_scans": 482,
+      "v6_new_unique_sessions": 533,
+      "total_unique_real_human_scans": 1015,
+      "exceeds_1000_scans": true
+    },
+    "post_intervention_dfc0_sealed": true,
+    "gate_pass": true
+  },
+  "gates_summary": {
+    "baseline_fixed_point_pass": true,
+    "adjoint_vjp_le_1e7_pass": true,
+    "hurwitz_stability_7tr_pass": true,
+    "joint7_t4_full_rank_all_pairs_ge_2p5_pass": true,
+    "bids_ingestion_baseline_qc_pass": true,
+    "all_v6_e0_gates_pass": true
+  }
+}

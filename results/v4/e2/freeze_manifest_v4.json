@@ -1,0 +1,266 @@
+{
+  "version": "V4",
+  "frozen_utc": "2026-11-29T01:01:03.804988+00:00",
+  "locked_file_sha256": {
+    "src/brain_rewire/lyapunov/mou_cayley_smith.py": "607d70d5b9f97e6d6ae4f1f42b2e2a7337b17a470729250aefaa01b7a36efd25",
+    "src/brain_rewire/plasticity/rules.py": "c9ef7349fe9cc6dae86c654f8801975934f803a0c362114d8805cd6e2b2e6be8",
+    "src/brain_rewire/plasticity/v4_operator.py": "df244c2ad73b253c571b0c6ffb74efccaca64b44d5797c7111e06823194993a6",
+    "src/brain_rewire/plasticity/v4_inversion.py": "061e6ad491bee598b6537a6d91fd364c8add028210ecfef2747564616c4879b5",
+    "src/brain_rewire/experiments/v4_e2_mou_adapters.py": "757734164e95da14826d1b39284aa72774292dc787e7e78107d1c7bf38e1bbae",
+    "src/brain_rewire/experiments/eval_v4.py": "cdd9b4d03e1294450d2bf167b8ec3f034c4047338e897f61520d2b38cb28989c"
+  },
+  "prereg_operator_config": {
+    "eta": 0.22,
+    "lam_pop": 0.22,
+    "kappa": 0.22,
+    "mu": 0.18,
+    "tau_use": 1.0,
+    "dt_day": 1.0,
+    "r_min": 0.02,
+    "r_max": 2.2,
+    "g_min": 0.5,
+    "g_max": 1.8,
+    "hurwitz_margin": 0.05,
+    "lam_prior_std": 0.18
+  },
+  "prereg_inversion_config": {
+    "w_max": 2.5,
+    "max_gn_iters": 6,
+    "gn_damping": 0.0001,
+    "fd_eps": 0.001,
+    "bic_min_penalty_per_param": 9.0,
+    "bic_ebic_gamma": 0.5,
+    "delta_bic_tie": 2.0,
+    "min_pair_sep_threshold": 2.0,
+    "min_active_weight": 0.12,
+    "n_bootstrap": 1000,
+    "bootstrap_seed": 202644
+  },
+  "prereg_drives": {
+    "cast_disuse": -0.65,
+    "skill_training": 0.3,
+    "focal_rtms": 0.45
+  },
+  "v4_e2_gate_summary": {
+    "cohorts": [
+      "ds002766",
+      "ds007022",
+      "scidata2025"
+    ],
+    "ds002766": {
+      "gate_pass": true,
+      "subjects": [
+        {
+          "subject": "sub-cast1",
+          "cohort": "ds002766",
+          "tr_sec": 2.2,
+          "n_rois": 200,
+          "n_fit_frames": 4036,
+          "n_test_frames": 4047,
+          "heldout_whole_brain_fc0_r": 0.9525,
+          "heldout_homotopic_mean_abs_err": 0.049,
+          "heldout_homotopic_signed_err": -0.0185,
+          "heldout_primary_edge_emp": 0.7404,
+          "heldout_primary_edge_mod": 0.6441,
+          "heldout_primary_edge_abs_err": 0.0963,
+          "heldout_fc_lag_r": 0.94,
+          "max_real_eig_J0": -0.1029,
+          "min_eig_Sigma_in0": 0.009434,
+          "psd_clip_energy_frac": 0.0,
+          "gate_pass": true
+        },
+        {
+          "subject": "sub-cast2",
+          "cohort": "ds002766",
+          "tr_sec": 1.1,
+          "n_rois": 200,
+          "n_fit_frames": 8495,
+          "n_test_frames": 9241,
+          "heldout_whole_brain_fc0_r": 0.9705,
+          "heldout_homotopic_mean_abs_err": 0.0436,
+          "heldout_homotopic_signed_err": 0.012,
+          "heldout_primary_edge_emp": 0.6727,
+          "heldout_primary_edge_mod": 0.6739,
+          "heldout_primary_edge_abs_err": 0.0012,
+          "heldout_fc_lag_r": 0.9674,
+          "max_real_eig_J0": -0.0989,
+          "min_eig_Sigma_in0": 0.007902,
+          "psd_clip_energy_frac": 0.0,
+          "gate_pass": true
+        },
+        {
+          "subject": "sub-cast3",
+          "cohort": "ds002766",
+          "tr_sec": 1.1,
+          "n_rois": 200,
+          "n_fit_frames": 11368,
+          "n_test_frames": 11324,
+          "heldout_whole_brain_fc0_r": 0.9661,
+          "heldout_homotopic_mean_abs_err": 0.0459,
+          "heldout_homotopic_signed_err": -0.0062,
+          "heldout_primary_edge_emp": 0.8443,
+          "heldout_primary_edge_mod": 0.7579,
+          "heldout_primary_edge_abs_err": 0.0864,
+          "heldout_fc_lag_r": 0.9647,
+          "max_real_eig_J0": -0.0874,
+          "min_eig_Sigma_in0": 0.006973,
+          "psd_clip_energy_frac": 0.0,
+          "gate_pass": true
+        }
+      ]
+    },
+    "ds007022": {
+      "gate_pass": true,
+      "arm_group_heldout": {
+        "Braille": {
+          "subject": "Braille_GROUP",
+          "cohort": "ds007022",
+          "tr_sec": 1.41,
+          "n_rois": 200,
+          "n_fit_frames": 2073,
+          "n_test_frames": 2119,
+          "heldout_whole_brain_fc0_r": 0.9683,
+          "heldout_homotopic_mean_abs_err": 0.0373,
+          "heldout_homotopic_signed_err": -0.0184,
+          "heldout_primary_edge_emp": 0.498,
+          "heldout_primary_edge_mod": 0.5009,
+          "heldout_primary_edge_abs_err": 0.0029,
+          "heldout_fc_lag_r": 0.9517,
+          "max_real_eig_J0": -0.1797,
+          "min_eig_Sigma_in0": 0.050639,
+          "psd_clip_energy_frac": 0.0,
+          "gate_pass": true
+        },
+        "Music": {
+          "subject": "Music_GROUP",
+          "cohort": "ds007022",
+          "tr_sec": 1.41,
+          "n_rois": 200,
+          "n_fit_frames": 4175,
+          "n_test_frames": 4195,
+          "heldout_whole_brain_fc0_r": 0.9529,
+          "heldout_homotopic_mean_abs_err": 0.0389,
+          "heldout_homotopic_signed_err": -0.0006,
+          "heldout_primary_edge_emp": 0.6132,
+          "heldout_primary_edge_mod": 0.6362,
+          "heldout_primary_edge_abs_err": 0.023,
+          "heldout_fc_lag_r": 0.939,
+          "max_real_eig_J0": -0.1967,
+          "min_eig_Sigma_in0": 0.056925,
+          "psd_clip_energy_frac": 0.0,
+          "gate_pass": true
+        },
+        "Control": {
+          "subject": "Control_GROUP",
+          "cohort": "ds007022",
+          "tr_sec": 1.41,
+          "n_rois": 200,
+          "n_fit_frames": 2077,
+          "n_test_frames": 2122,
+          "heldout_whole_brain_fc0_r": 0.948,
+          "heldout_homotopic_mean_abs_err": 0.0434,
+          "heldout_homotopic_signed_err": -0.0228,
+          "heldout_primary_edge_emp": 0.5325,
+          "heldout_primary_edge_mod": 0.5439,
+          "heldout_primary_edge_abs_err": 0.0113,
+          "heldout_fc_lag_r": 0.9201,
+          "max_real_eig_J0": -0.1718,
+          "min_eig_Sigma_in0": 0.057539,
+          "psd_clip_energy_frac": 0.0,
+          "gate_pass": true
+        }
+      },
+      "arm_indiv_summaries": {
+        "Braille": {
+          "n_subjects": 10,
+          "mean_heldout_fc0_r": 0.8346,
+          "mean_homotopic_abs_err": 0.0987
+        },
+        "Music": {
+          "n_subjects": 10,
+          "mean_heldout_fc0_r": 0.7933,
+          "mean_homotopic_abs_err": 0.1089
+        },
+        "Control": {
+          "n_subjects": 10,
+          "mean_heldout_fc0_r": 0.7889,
+          "mean_homotopic_abs_err": 0.1114
+        }
+      }
+    },
+    "scidata2025": {
+      "gate_pass": true,
+      "n_subjects": 46,
+      "arm_group_heldout": {
+        "function_specific_10Hz_rTMS": {
+          "subject": "function_specific_10Hz_rTMS_GROUP",
+          "cohort": "scidata2025_rtms",
+          "tr_sec": 2.0,
+          "n_rois": 200,
+          "n_fit_frames": 1921,
+          "n_test_frames": 1891,
+          "heldout_whole_brain_fc0_r": 0.9346,
+          "heldout_homotopic_mean_abs_err": 0.0522,
+          "heldout_homotopic_signed_err": -0.0104,
+          "heldout_primary_edge_emp": 0.5813,
+          "heldout_primary_edge_mod": 0.6733,
+          "heldout_primary_edge_abs_err": 0.0919,
+          "heldout_fc_lag_r": 0.922,
+          "max_real_eig_J0": -0.0907,
+          "min_eig_Sigma_in0": 0.015674,
+          "psd_clip_energy_frac": 0.0,
+          "gate_pass": true
+        },
+        "hand_hotspot_10Hz_rTMS": {
+          "subject": "hand_hotspot_10Hz_rTMS_GROUP",
+          "cohort": "scidata2025_rtms",
+          "tr_sec": 2.0,
+          "n_rois": 200,
+          "n_fit_frames": 1795,
+          "n_test_frames": 1807,
+          "heldout_whole_brain_fc0_r": 0.9402,
+          "heldout_homotopic_mean_abs_err": 0.0457,
+          "heldout_homotopic_signed_err": -0.0194,
+          "heldout_primary_edge_emp": 0.6081,
+          "heldout_primary_edge_mod": 0.6305,
+          "heldout_primary_edge_abs_err": 0.0224,
+          "heldout_fc_lag_r": 0.9262,
+          "max_real_eig_J0": -0.0916,
+          "min_eig_Sigma_in0": 0.016798,
+          "psd_clip_energy_frac": 0.0,
+          "gate_pass": true
+        },
+        "motor_training_control": {
+          "subject": "motor_training_control_GROUP",
+          "cohort": "scidata2025_rtms",
+          "tr_sec": 2.0,
+          "n_rois": 200,
+          "n_fit_frames": 1792,
+          "n_test_frames": 1776,
+          "heldout_whole_brain_fc0_r": 0.9274,
+          "heldout_homotopic_mean_abs_err": 0.0597,
+          "heldout_homotopic_signed_err": -0.0248,
+          "heldout_primary_edge_emp": 0.6602,
+          "heldout_primary_edge_mod": 0.6849,
+          "heldout_primary_edge_abs_err": 0.0247,
+          "heldout_fc_lag_r": 0.9124,
+          "max_real_eig_J0": -0.0981,
+          "min_eig_Sigma_in0": 0.01239,
+          "psd_clip_energy_frac": 0.0,
+          "gate_pass": true
+        }
+      }
+    },
+    "overall_v4_e2_gate_pass": true
+  },
+  "amendments": [
+    {
+      "id": "AMENDMENT_1",
+      "timestamp_utc": "2026-11-29T01:54:55.389761+00:00",
+      "file": "src/brain_rewire/experiments/eval_v4.py",
+      "reason": "Pure data-loading array-shape fix: sub-cast1 has 13 cast sessions on disk (not 14); changed n_cast_w=14->13 in build_ds002766_group_cohort_observation. Zero changes to metrics, hypotheses, thresholds, or hyperparameters.",
+      "previous_sha256": "bf8076d76f914495f2aa23f66ecf5673cd9dfb105a430faa0fa18046dc367428",
+      "amended_sha256": "cdd9b4d03e1294450d2bf167b8ec3f034c4047338e897f61520d2b38cb28989c"
+    }
+  ]
+}

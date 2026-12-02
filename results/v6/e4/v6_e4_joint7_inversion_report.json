@@ -1,0 +1,1665 @@
+{
+  "stage": "V6-E4",
+  "elapsed_sec": 3542.7,
+  "cohorts_included": [
+    "ds002766_cast",
+    "ds007022_training",
+    "scidata2025_rtms",
+    "ds006693_aOFC_cTBS",
+    "ds006693_pOFC_cTBS",
+    "ds005598_reward_motor",
+    "ds005598_visuomotor_rot"
+  ],
+  "n_cohorts": 7,
+  "basis_rules": [
+    "bcm_prod",
+    "bcm_recv",
+    "bcm_send",
+    "het_norm",
+    "local_gain"
+  ],
+  "tau_theta_grid": [
+    7.0,
+    14.0,
+    28.0,
+    56.0
+  ],
+  "joint7_result": {
+    "status": "cannot_tell",
+    "predicted_label": "cannot_tell",
+    "predicted_support": [],
+    "best_tau_theta": 28.0,
+    "best_weights": {
+      "bcm_prod": 0.0,
+      "bcm_recv": 0.0,
+      "bcm_send": 0.0,
+      "het_norm": 0.0,
+      "local_gain": 0.0
+    },
+    "best_subset_bic": 976.301,
+    "null_bic": 976.301,
+    "delta_bic_vs_null": 0.0,
+    "runner_up_label": "bcm_send",
+    "delta_bic_vs_runner_up": 0.369,
+    "tied_candidates": [
+      "no_rule",
+      "bcm_send",
+      "bcm_prod"
+    ],
+    "projected_noise_var": 489.9511,
+    "bic_penalty_per_param": 9.0,
+    "bootstrap_ci_95": {
+      "bcm_prod": [
+        0.0,
+        0.0
+      ],
+      "bcm_recv": [
+        0.0,
+        0.5023
+      ],
+      "bcm_send": [
+        0.0,
+        0.5609
+      ],
+      "het_norm": [
+        0.0,
+        0.2504
+      ],
+      "local_gain": [
+        0.0,
+        0.2712
+      ]
+    },
+    "bootstrap_support_freq": {
+      "bcm_prod": 0.001,
+      "bcm_recv": 0.681,
+      "bcm_send": 0.694,
+      "het_norm": 0.059,
+      "local_gain": 0.197
+    },
+    "tau_theta_bootstrap_ci_95": [
+      56.0,
+      56.0
+    ],
+    "tau_theta_bootstrap_probs": {
+      "7.0d": 0.008,
+      "14.0d": 0.002,
+      "28.0d": 0.008,
+      "56.0d": 0.982
+    },
+    "tau_theta_profile_bic": {
+      "7.0d": 976.301,
+      "14.0d": 976.301,
+      "28.0d": 976.301,
+      "56.0d": 976.301
+    },
+    "pairwise_separations_10": {
+      "bcm_prod_vs_bcm_recv": 2.481,
+      "bcm_prod_vs_bcm_send": 2.357,
+      "bcm_prod_vs_het_norm": 3.907,
+      "bcm_prod_vs_local_gain": 6.84,
+      "bcm_recv_vs_bcm_send": 4.386,
+      "bcm_recv_vs_het_norm": 3.891,
+      "bcm_recv_vs_local_gain": 7.388,
+      "bcm_send_vs_het_norm": 3.949,
+      "bcm_send_vs_local_gain": 6.683,
+      "het_norm_vs_local_gain": 3.722
+    },
+    "min_pair_sep": 2.357,
+    "worst_pair": "bcm_prod_vs_bcm_send",
+    "channel_scale_diagnostics": [
+      {
+        "cohort_id": "ds002766_cast",
+        "n_subjects": 3,
+        "n_pre": 6,
+        "n_eval": 7,
+        "pre_rms": [
+          0.05603,
+          0.15671,
+          0.01552
+        ],
+        "empirical_sem_scaled": [
+          0.0904,
+          0.26523,
+          0.02371
+        ],
+        "final_scales": [
+          0.0904,
+          0.26523,
+          0.02371
+        ],
+        "single_baseline_alff_floor_applied": false
+      },
+      {
+        "cohort_id": "ds007022_training",
+        "n_subjects": 20,
+        "n_pre": 1,
+        "n_eval": 3,
+        "pre_rms": [
+          0.02836,
+          0.0,
+          0.00929
+        ],
+        "empirical_sem_scaled": [
+          0.05249,
+          0.14056,
+          0.01667
+        ],
+        "final_scales": [
+          0.05249,
+          0.14056,
+          0.01667
+        ],
+        "single_baseline_alff_floor_applied": true
+      },
+      {
+        "cohort_id": "scidata2025_rtms",
+        "n_subjects": 31,
+        "n_pre": 1,
+        "n_eval": 1,
+        "pre_rms": [
+          0.02026,
+          0.0,
+          0.00699
+        ],
+        "empirical_sem_scaled": [
+          0.04503,
+          0.10686,
+          0.01422
+        ],
+        "final_scales": [
+          0.04503,
+          0.10686,
+          0.01422
+        ],
+        "single_baseline_alff_floor_applied": true
+      },
+      {
+        "cohort_id": "ds006693_aOFC_cTBS",
+        "n_subjects": 21,
+        "n_pre": 1,
+        "n_eval": 1,
+        "pre_rms": [
+          0.02119,
+          0.0,
+          0.00677
+        ],
+        "empirical_sem_scaled": [
+          0.04974,
+          0.40666,
+          0.01166
+        ],
+        "final_scales": [
+          0.04974,
+          0.40666,
+          0.01166
+        ],
+        "single_baseline_alff_floor_applied": true
+      },
+      {
+        "cohort_id": "ds006693_pOFC_cTBS",
+        "n_subjects": 23,
+        "n_pre": 1,
+        "n_eval": 1,
+        "pre_rms": [
+          0.02325,
+          0.0,
+          0.00639
+        ],
+        "empirical_sem_scaled": [
+          0.04171,
+          0.24869,
+          0.01101
+        ],
+        "final_scales": [
+          0.04171,
+          0.24869,
+          0.01101
+        ],
+        "single_baseline_alff_floor_applied": true
+      },
+      {
+        "cohort_id": "ds005598_reward_motor",
+        "n_subjects": 36,
+        "n_pre": 1,
+        "n_eval": 1,
+        "pre_rms": [
+          0.01841,
+          0.0,
+          0.0071
+        ],
+        "empirical_sem_scaled": [
+          0.0368,
+          0.07271,
+          0.01104
+        ],
+        "final_scales": [
+          0.0368,
+          0.07271,
+          0.01104
+        ],
+        "single_baseline_alff_floor_applied": true
+      },
+      {
+        "cohort_id": "ds005598_visuomotor_rot",
+        "n_subjects": 36,
+        "n_pre": 1,
+        "n_eval": 1,
+        "pre_rms": [
+          0.02196,
+          0.0,
+          0.00766
+        ],
+        "empirical_sem_scaled": [
+          0.04531,
+          0.09525,
+          0.01209
+        ],
+        "final_scales": [
+          0.04531,
+          0.09525,
+          0.01209
+        ],
+        "single_baseline_alff_floor_applied": true
+      }
+    ],
+    "redistribution_diagnostics": [
+      {
+        "cohort_id": "ds002766_cast",
+        "obs_rms_raw_intra": 0.08576,
+        "obs_rms_debiased_intra": 0.06392,
+        "noise_rms_intra": 0.05717,
+        "obs_rms_raw_cross": 0.08572,
+        "obs_rms_debiased_cross": 0.06391,
+        "noise_rms_cross": 0.05712
+      },
+      {
+        "cohort_id": "ds007022_training",
+        "obs_rms_raw_intra": 0.02629,
+        "obs_rms_debiased_intra": 0.0134,
+        "noise_rms_intra": 0.02262,
+        "obs_rms_raw_cross": 0.03017,
+        "obs_rms_debiased_cross": 0.01555,
+        "noise_rms_cross": 0.02585
+      },
+      {
+        "cohort_id": "scidata2025_rtms",
+        "obs_rms_raw_intra": 0.03609,
+        "obs_rms_debiased_intra": 0.01354,
+        "noise_rms_intra": 0.03346,
+        "obs_rms_raw_cross": 0.04958,
+        "obs_rms_debiased_cross": 0.02574,
+        "noise_rms_cross": 0.04238
+      },
+      {
+        "cohort_id": "ds006693_aOFC_cTBS",
+        "obs_rms_raw_intra": 0.03761,
+        "obs_rms_debiased_intra": 0.03087,
+        "noise_rms_intra": 0.02148,
+        "obs_rms_raw_cross": 0.04355,
+        "obs_rms_debiased_cross": 0.02419,
+        "noise_rms_cross": 0.03621
+      },
+      {
+        "cohort_id": "ds006693_pOFC_cTBS",
+        "obs_rms_raw_intra": 0.02922,
+        "obs_rms_debiased_intra": 0.00818,
+        "noise_rms_intra": 0.02805,
+        "obs_rms_raw_cross": 0.03564,
+        "obs_rms_debiased_cross": 0.00363,
+        "noise_rms_cross": 0.03546
+      },
+      {
+        "cohort_id": "ds005598_reward_motor",
+        "obs_rms_raw_intra": 0.03497,
+        "obs_rms_debiased_intra": 0.01844,
+        "noise_rms_intra": 0.02971,
+        "obs_rms_raw_cross": 0.04005,
+        "obs_rms_debiased_cross": 0.02466,
+        "noise_rms_cross": 0.03156
+      },
+      {
+        "cohort_id": "ds005598_visuomotor_rot",
+        "obs_rms_raw_intra": 0.05277,
+        "obs_rms_debiased_intra": 0.03559,
+        "noise_rms_intra": 0.03897,
+        "obs_rms_raw_cross": 0.04892,
+        "obs_rms_debiased_cross": 0.02497,
+        "noise_rms_cross": 0.04207
+      }
+    ],
+    "coupled_subset_summary": {
+      "bcm_prod": {
+        "effective_label": "bcm_prod",
+        "tau_theta": 56.0,
+        "chi2": 965.587,
+        "delta_chi2_vs_null": 10.714,
+        "bic": 977.36,
+        "delta_bic_vs_null": -1.059,
+        "r2_projected": 0.411,
+        "weights": {
+          "bcm_prod": 0.2023,
+          "bcm_recv": 0.0,
+          "bcm_send": 0.0,
+          "het_norm": 0.0,
+          "local_gain": 0.0
+        }
+      },
+      "bcm_recv": {
+        "effective_label": "bcm_recv",
+        "tau_theta": 28.0,
+        "chi2": 966.61,
+        "delta_chi2_vs_null": 9.691,
+        "bic": 978.382,
+        "delta_bic_vs_null": -2.082,
+        "r2_projected": 0.3823,
+        "weights": {
+          "bcm_prod": 0.0,
+          "bcm_recv": 0.379,
+          "bcm_send": 0.0,
+          "het_norm": 0.0,
+          "local_gain": 0.0
+        }
+      },
+      "bcm_send": {
+        "effective_label": "bcm_send",
+        "tau_theta": 56.0,
+        "chi2": 964.897,
+        "delta_chi2_vs_null": 11.404,
+        "bic": 976.67,
+        "delta_bic_vs_null": -0.369,
+        "r2_projected": 0.4535,
+        "weights": {
+          "bcm_prod": 0.0,
+          "bcm_recv": 0.0,
+          "bcm_send": 0.4541,
+          "het_norm": 0.0,
+          "local_gain": 0.0
+        }
+      },
+      "het_norm": {
+        "effective_label": "no_rule",
+        "tau_theta": 7.0,
+        "chi2": 976.301,
+        "delta_chi2_vs_null": 0.0,
+        "bic": 976.301,
+        "delta_bic_vs_null": 0.0,
+        "r2_projected": 0.0,
+        "weights": {
+          "bcm_prod": 0.0,
+          "bcm_recv": 0.0,
+          "bcm_send": 0.0,
+          "het_norm": 0.0,
+          "local_gain": 0.0
+        }
+      },
+      "local_gain": {
+        "effective_label": "local_gain",
+        "tau_theta": 7.0,
+        "chi2": 973.366,
+        "delta_chi2_vs_null": 2.935,
+        "bic": 982.366,
+        "delta_bic_vs_null": -6.065,
+        "r2_projected": 0.0851,
+        "weights": {
+          "bcm_prod": 0.0,
+          "bcm_recv": 0.0,
+          "bcm_send": 0.0,
+          "het_norm": 0.0,
+          "local_gain": 0.312
+        }
+      },
+      "bcm_prod+local_gain": {
+        "effective_label": "bcm_prod+local_gain",
+        "tau_theta": 56.0,
+        "chi2": 959.302,
+        "delta_chi2_vs_null": 16.999,
+        "bic": 980.075,
+        "delta_bic_vs_null": -3.774,
+        "r2_projected": 0.5413,
+        "weights": {
+          "bcm_prod": 0.374,
+          "bcm_recv": 0.0,
+          "bcm_send": 0.0,
+          "het_norm": 0.0,
+          "local_gain": 0.4248
+        }
+      },
+      "bcm_recv+local_gain": {
+        "effective_label": "bcm_recv",
+        "tau_theta": 7.0,
+        "chi2": 968.614,
+        "delta_chi2_vs_null": 7.687,
+        "bic": 980.386,
+        "delta_bic_vs_null": -4.085,
+        "r2_projected": 0.3053,
+        "weights": {
+          "bcm_prod": 0.0,
+          "bcm_recv": 0.4552,
+          "bcm_send": 0.0,
+          "het_norm": 0.0,
+          "local_gain": 0.0
+        }
+      },
+      "bcm_send+local_gain": {
+        "effective_label": "bcm_send",
+        "tau_theta": 28.0,
+        "chi2": 964.966,
+        "delta_chi2_vs_null": 11.335,
+        "bic": 976.739,
+        "delta_bic_vs_null": -0.438,
+        "r2_projected": 0.4569,
+        "weights": {
+          "bcm_prod": 0.0,
+          "bcm_recv": 0.0,
+          "bcm_send": 0.4123,
+          "het_norm": 0.0,
+          "local_gain": 0.0
+        }
+      },
+      "het_norm+local_gain": {
+        "effective_label": "local_gain",
+        "tau_theta": 7.0,
+        "chi2": 973.366,
+        "delta_chi2_vs_null": 2.935,
+        "bic": 982.366,
+        "delta_bic_vs_null": -6.065,
+        "r2_projected": 0.0851,
+        "weights": {
+          "bcm_prod": 0.0,
+          "bcm_recv": 0.0,
+          "bcm_send": 0.0,
+          "het_norm": 0.0,
+          "local_gain": 0.312
+        }
+      },
+      "bcm_prod+het_norm": {
+        "effective_label": "bcm_prod",
+        "tau_theta": 56.0,
+        "chi2": 965.587,
+        "delta_chi2_vs_null": 10.714,
+        "bic": 977.36,
+        "delta_bic_vs_null": -1.059,
+        "r2_projected": 0.411,
+        "weights": {
+          "bcm_prod": 0.2023,
+          "bcm_recv": 0.0,
+          "bcm_send": 0.0,
+          "het_norm": 0.0,
+          "local_gain": 0.0
+        }
+      },
+      "bcm_prod+het_norm+local_gain": {
+        "effective_label": "bcm_prod+local_gain",
+        "tau_theta": 56.0,
+        "chi2": 959.302,
+        "delta_chi2_vs_null": 16.999,
+        "bic": 980.075,
+        "delta_bic_vs_null": -3.774,
+        "r2_projected": 0.5413,
+        "weights": {
+          "bcm_prod": 0.374,
+          "bcm_recv": 0.0,
+          "bcm_send": 0.0,
+          "het_norm": 0.0,
+          "local_gain": 0.4248
+        }
+      }
+    },
+    "top_6_subsets": [
+      {
+        "label": "no_rule",
+        "k": 0,
+        "tau_theta": 28.0,
+        "bic": 976.301,
+        "chi2": 976.301,
+        "delta_chi2_vs_null": 0.0,
+        "r2_projected": 0.0,
+        "weights": {
+          "bcm_prod": 0.0,
+          "bcm_recv": 0.0,
+          "bcm_send": 0.0,
+          "het_norm": 0.0,
+          "local_gain": 0.0
+        }
+      },
+      {
+        "label": "bcm_send",
+        "k": 1,
+        "tau_theta": 56.0,
+        "bic": 976.67,
+        "chi2": 964.897,
+        "delta_chi2_vs_null": 11.404,
+        "r2_projected": 0.4535,
+        "weights": {
+          "bcm_prod": 0.0,
+          "bcm_recv": 0.0,
+          "bcm_send": 0.4541,
+          "het_norm": 0.0,
+          "local_gain": 0.0
+        }
+      },
+      {
+        "label": "bcm_prod",
+        "k": 1,
+        "tau_theta": 56.0,
+        "bic": 977.36,
+        "chi2": 965.587,
+        "delta_chi2_vs_null": 10.714,
+        "r2_projected": 0.411,
+        "weights": {
+          "bcm_prod": 0.2023,
+          "bcm_recv": 0.0,
+          "bcm_send": 0.0,
+          "het_norm": 0.0,
+          "local_gain": 0.0
+        }
+      },
+      {
+        "label": "bcm_recv",
+        "k": 1,
+        "tau_theta": 28.0,
+        "bic": 978.382,
+        "chi2": 966.61,
+        "delta_chi2_vs_null": 9.691,
+        "r2_projected": 0.3823,
+        "weights": {
+          "bcm_prod": 0.0,
+          "bcm_recv": 0.379,
+          "bcm_send": 0.0,
+          "het_norm": 0.0,
+          "local_gain": 0.0
+        }
+      },
+      {
+        "label": "bcm_prod+local_gain",
+        "k": 2,
+        "tau_theta": 56.0,
+        "bic": 980.075,
+        "chi2": 959.302,
+        "delta_chi2_vs_null": 16.999,
+        "r2_projected": 0.5413,
+        "weights": {
+          "bcm_prod": 0.374,
+          "bcm_recv": 0.0,
+          "bcm_send": 0.0,
+          "het_norm": 0.0,
+          "local_gain": 0.4248
+        }
+      },
+      {
+        "label": "local_gain",
+        "k": 1,
+        "tau_theta": 28.0,
+        "bic": 982.366,
+        "chi2": 973.366,
+        "delta_chi2_vs_null": 2.935,
+        "r2_projected": 0.0851,
+        "weights": {
+          "bcm_prod": 0.0,
+          "bcm_recv": 0.0,
+          "bcm_send": 0.0,
+          "het_norm": 0.0,
+          "local_gain": 0.312
+        }
+      }
+    ]
+  },
+  "ablations": {
+    "v5_joint3_under_v6": {
+      "status": "no_rule",
+      "predicted_label": "no_rule",
+      "predicted_support": [],
+      "best_tau_theta": 28.0,
+      "best_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.0,
+        "het_norm": 0.0,
+        "local_gain": 0.0
+      },
+      "best_subset_bic": 366.748,
+      "null_bic": 366.748,
+      "delta_bic_vs_null": 0.0,
+      "runner_up_label": "het_norm",
+      "delta_bic_vs_runner_up": 2.121,
+      "tied_candidates": [
+        "no_rule"
+      ],
+      "projected_noise_var": 449.4438,
+      "bic_penalty_per_param": 9.0,
+      "bootstrap_ci_95": {
+        "bcm_prod": [
+          0.0,
+          0.0
+        ],
+        "bcm_recv": [
+          0.0,
+          0.0905
+        ],
+        "bcm_send": [
+          0.0,
+          0.4582
+        ],
+        "het_norm": [
+          0.0,
+          1.0731
+        ],
+        "local_gain": [
+          0.0,
+          0.3483
+        ]
+      },
+      "bootstrap_support_freq": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.016,
+        "bcm_send": 0.468,
+        "het_norm": 0.872,
+        "local_gain": 0.261
+      },
+      "tau_theta_bootstrap_ci_95": [
+        7.0,
+        56.0
+      ],
+      "tau_theta_bootstrap_probs": {
+        "7.0d": 0.28,
+        "14.0d": 0.042,
+        "28.0d": 0.02,
+        "56.0d": 0.658
+      },
+      "tau_theta_profile_bic": {
+        "7.0d": 366.748,
+        "14.0d": 366.748,
+        "28.0d": 366.748,
+        "56.0d": 366.748
+      },
+      "pairwise_separations_10": {
+        "bcm_prod_vs_bcm_recv": 2.311,
+        "bcm_prod_vs_bcm_send": 2.204,
+        "bcm_prod_vs_het_norm": 2.849,
+        "bcm_prod_vs_local_gain": 4.715,
+        "bcm_recv_vs_bcm_send": 4.088,
+        "bcm_recv_vs_het_norm": 2.754,
+        "bcm_recv_vs_local_gain": 5.697,
+        "bcm_send_vs_het_norm": 2.972,
+        "bcm_send_vs_local_gain": 4.417,
+        "het_norm_vs_local_gain": 3.18
+      },
+      "min_pair_sep": 2.204,
+      "worst_pair": "bcm_prod_vs_bcm_send",
+      "channel_scale_diagnostics": [
+        {
+          "cohort_id": "ds002766_cast",
+          "n_subjects": 3,
+          "n_pre": 6,
+          "n_eval": 7,
+          "pre_rms": [
+            0.05603,
+            0.15671,
+            0.01552
+          ],
+          "empirical_sem_scaled": [
+            0.0904,
+            0.26523,
+            0.02371
+          ],
+          "final_scales": [
+            0.0904,
+            0.26523,
+            0.02371
+          ],
+          "single_baseline_alff_floor_applied": false
+        },
+        {
+          "cohort_id": "ds007022_training",
+          "n_subjects": 20,
+          "n_pre": 1,
+          "n_eval": 3,
+          "pre_rms": [
+            0.02836,
+            0.0,
+            0.00929
+          ],
+          "empirical_sem_scaled": [
+            0.05249,
+            0.14056,
+            0.01667
+          ],
+          "final_scales": [
+            0.05249,
+            0.14056,
+            0.01667
+          ],
+          "single_baseline_alff_floor_applied": true
+        },
+        {
+          "cohort_id": "scidata2025_rtms",
+          "n_subjects": 31,
+          "n_pre": 1,
+          "n_eval": 1,
+          "pre_rms": [
+            0.02026,
+            0.0,
+            0.00699
+          ],
+          "empirical_sem_scaled": [
+            0.04503,
+            0.10686,
+            0.01422
+          ],
+          "final_scales": [
+            0.04503,
+            0.10686,
+            0.01422
+          ],
+          "single_baseline_alff_floor_applied": true
+        }
+      ],
+      "redistribution_diagnostics": [
+        {
+          "cohort_id": "ds002766_cast",
+          "obs_rms_raw_intra": 0.08576,
+          "obs_rms_debiased_intra": 0.06392,
+          "noise_rms_intra": 0.05717,
+          "obs_rms_raw_cross": 0.08572,
+          "obs_rms_debiased_cross": 0.06391,
+          "noise_rms_cross": 0.05712
+        },
+        {
+          "cohort_id": "ds007022_training",
+          "obs_rms_raw_intra": 0.02629,
+          "obs_rms_debiased_intra": 0.0134,
+          "noise_rms_intra": 0.02262,
+          "obs_rms_raw_cross": 0.03017,
+          "obs_rms_debiased_cross": 0.01555,
+          "noise_rms_cross": 0.02585
+        },
+        {
+          "cohort_id": "scidata2025_rtms",
+          "obs_rms_raw_intra": 0.03609,
+          "obs_rms_debiased_intra": 0.01354,
+          "noise_rms_intra": 0.03346,
+          "obs_rms_raw_cross": 0.04958,
+          "obs_rms_debiased_cross": 0.02574,
+          "noise_rms_cross": 0.04238
+        }
+      ],
+      "coupled_subset_summary": {
+        "bcm_prod": {
+          "effective_label": "bcm_prod",
+          "tau_theta": 56.0,
+          "chi2": 361.375,
+          "delta_chi2_vs_null": 5.373,
+          "bic": 373.148,
+          "delta_bic_vs_null": -6.4,
+          "r2_projected": 0.4533,
+          "weights": {
+            "bcm_prod": 0.239,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        "bcm_recv": {
+          "effective_label": "bcm_recv",
+          "tau_theta": 28.0,
+          "chi2": 362.494,
+          "delta_chi2_vs_null": 4.254,
+          "bic": 374.266,
+          "delta_bic_vs_null": -7.518,
+          "r2_projected": 0.3743,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.374,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        "bcm_send": {
+          "effective_label": "bcm_send",
+          "tau_theta": 56.0,
+          "chi2": 360.874,
+          "delta_chi2_vs_null": 5.873,
+          "bic": 372.647,
+          "delta_bic_vs_null": -5.899,
+          "r2_projected": 0.5092,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.5709,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        "het_norm": {
+          "effective_label": "het_norm",
+          "tau_theta": 7.0,
+          "chi2": 359.869,
+          "delta_chi2_vs_null": 6.879,
+          "bic": 368.869,
+          "delta_bic_vs_null": -2.121,
+          "r2_projected": 0.5744,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 1.4973,
+            "local_gain": 0.0
+          }
+        },
+        "local_gain": {
+          "effective_label": "local_gain",
+          "tau_theta": 7.0,
+          "chi2": 363.104,
+          "delta_chi2_vs_null": 3.644,
+          "bic": 372.104,
+          "delta_bic_vs_null": -5.356,
+          "r2_projected": 0.3226,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.3516
+          }
+        },
+        "bcm_prod+local_gain": {
+          "effective_label": "bcm_prod",
+          "tau_theta": 28.0,
+          "chi2": 361.635,
+          "delta_chi2_vs_null": 5.113,
+          "bic": 373.408,
+          "delta_bic_vs_null": -6.66,
+          "r2_projected": 0.4373,
+          "weights": {
+            "bcm_prod": 0.1886,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        "bcm_recv+local_gain": {
+          "effective_label": "bcm_recv+local_gain",
+          "tau_theta": 56.0,
+          "chi2": 360.243,
+          "delta_chi2_vs_null": 6.505,
+          "bic": 381.016,
+          "delta_bic_vs_null": -14.268,
+          "r2_projected": 0.4311,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.9066,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.4083
+          }
+        },
+        "bcm_send+local_gain": {
+          "effective_label": "bcm_send",
+          "tau_theta": 28.0,
+          "chi2": 361.05,
+          "delta_chi2_vs_null": 5.698,
+          "bic": 372.822,
+          "delta_bic_vs_null": -6.074,
+          "r2_projected": 0.5018,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.4479,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        "het_norm+local_gain": {
+          "effective_label": "het_norm+local_gain",
+          "tau_theta": 7.0,
+          "chi2": 360.461,
+          "delta_chi2_vs_null": 6.287,
+          "bic": 378.461,
+          "delta_bic_vs_null": -11.713,
+          "r2_projected": 0.5423,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 1.1709,
+            "local_gain": 0.1365
+          }
+        },
+        "bcm_prod+het_norm": {
+          "effective_label": "het_norm",
+          "tau_theta": 56.0,
+          "chi2": 361.363,
+          "delta_chi2_vs_null": 5.385,
+          "bic": 370.363,
+          "delta_bic_vs_null": -3.615,
+          "r2_projected": 0.472,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 1.2812,
+            "local_gain": 0.0
+          }
+        },
+        "bcm_prod+het_norm+local_gain": {
+          "effective_label": "het_norm",
+          "tau_theta": 28.0,
+          "chi2": 361.945,
+          "delta_chi2_vs_null": 4.802,
+          "bic": 370.945,
+          "delta_bic_vs_null": -4.198,
+          "r2_projected": 0.422,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 1.0693,
+            "local_gain": 0.0
+          }
+        }
+      },
+      "top_6_subsets": [
+        {
+          "label": "no_rule",
+          "k": 0,
+          "tau_theta": 28.0,
+          "bic": 366.748,
+          "chi2": 366.748,
+          "delta_chi2_vs_null": 0.0,
+          "r2_projected": 0.0,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "het_norm",
+          "k": 1,
+          "tau_theta": 56.0,
+          "bic": 368.869,
+          "chi2": 359.869,
+          "delta_chi2_vs_null": 6.879,
+          "r2_projected": 0.5744,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 1.4973,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "local_gain",
+          "k": 1,
+          "tau_theta": 56.0,
+          "bic": 372.104,
+          "chi2": 363.104,
+          "delta_chi2_vs_null": 3.644,
+          "r2_projected": 0.3226,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.3516
+          }
+        },
+        {
+          "label": "bcm_send",
+          "k": 1,
+          "tau_theta": 56.0,
+          "bic": 372.647,
+          "chi2": 360.874,
+          "delta_chi2_vs_null": 5.874,
+          "r2_projected": 0.5092,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.5709,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "bcm_prod",
+          "k": 1,
+          "tau_theta": 56.0,
+          "bic": 373.148,
+          "chi2": 361.375,
+          "delta_chi2_vs_null": 5.373,
+          "r2_projected": 0.4533,
+          "weights": {
+            "bcm_prod": 0.2388,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "bcm_recv",
+          "k": 1,
+          "tau_theta": 28.0,
+          "bic": 374.266,
+          "chi2": 362.494,
+          "delta_chi2_vs_null": 4.254,
+          "r2_projected": 0.3743,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.374,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        }
+      ]
+    },
+    "new4_cohorts_only": {
+      "status": "cannot_tell",
+      "predicted_label": "cannot_tell",
+      "predicted_support": [
+        "bcm_send",
+        "local_gain"
+      ],
+      "best_tau_theta": 56.0,
+      "best_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.0,
+        "bcm_send": 2.5,
+        "het_norm": 0.0,
+        "local_gain": 2.5
+      },
+      "best_subset_bic": 716.427,
+      "null_bic": 717.61,
+      "delta_bic_vs_null": 1.183,
+      "runner_up_label": "no_rule",
+      "delta_bic_vs_runner_up": 1.183,
+      "tied_candidates": [
+        "bcm_send+local_gain",
+        "no_rule"
+      ],
+      "projected_noise_var": 436.8765,
+      "bic_penalty_per_param": 9.0,
+      "bootstrap_ci_95": {
+        "bcm_prod": [
+          0.0,
+          2.5
+        ],
+        "bcm_recv": [
+          0.0,
+          2.5
+        ],
+        "bcm_send": [
+          0.0,
+          2.5
+        ],
+        "het_norm": [
+          0.0,
+          0.0
+        ],
+        "local_gain": [
+          0.0,
+          2.5
+        ]
+      },
+      "bootstrap_support_freq": {
+        "bcm_prod": 0.123,
+        "bcm_recv": 0.725,
+        "bcm_send": 0.962,
+        "het_norm": 0.005,
+        "local_gain": 0.95
+      },
+      "tau_theta_bootstrap_ci_95": [
+        7.0,
+        56.0
+      ],
+      "tau_theta_bootstrap_probs": {
+        "7.0d": 0.143,
+        "14.0d": 0.344,
+        "28.0d": 0.156,
+        "56.0d": 0.357
+      },
+      "tau_theta_profile_bic": {
+        "7.0d": 717.61,
+        "14.0d": 717.61,
+        "28.0d": 717.61,
+        "56.0d": 716.427
+      },
+      "pairwise_separations_10": {
+        "bcm_prod_vs_bcm_recv": 0.311,
+        "bcm_prod_vs_bcm_send": 0.341,
+        "bcm_prod_vs_het_norm": 4.388,
+        "bcm_prod_vs_local_gain": 1.913,
+        "bcm_recv_vs_bcm_send": 0.592,
+        "bcm_recv_vs_het_norm": 2.038,
+        "bcm_recv_vs_local_gain": 1.913,
+        "bcm_send_vs_het_norm": 2.234,
+        "bcm_send_vs_local_gain": 1.913,
+        "het_norm_vs_local_gain": 0.954
+      },
+      "min_pair_sep": 0.311,
+      "worst_pair": "bcm_prod_vs_bcm_recv",
+      "channel_scale_diagnostics": [
+        {
+          "cohort_id": "ds006693_aOFC_cTBS",
+          "n_subjects": 21,
+          "n_pre": 1,
+          "n_eval": 1,
+          "pre_rms": [
+            0.02119,
+            0.0,
+            0.00677
+          ],
+          "empirical_sem_scaled": [
+            0.04974,
+            0.40666,
+            0.01166
+          ],
+          "final_scales": [
+            0.04974,
+            0.40666,
+            0.01166
+          ],
+          "single_baseline_alff_floor_applied": true
+        },
+        {
+          "cohort_id": "ds006693_pOFC_cTBS",
+          "n_subjects": 23,
+          "n_pre": 1,
+          "n_eval": 1,
+          "pre_rms": [
+            0.02325,
+            0.0,
+            0.00639
+          ],
+          "empirical_sem_scaled": [
+            0.04171,
+            0.24869,
+            0.01101
+          ],
+          "final_scales": [
+            0.04171,
+            0.24869,
+            0.01101
+          ],
+          "single_baseline_alff_floor_applied": true
+        },
+        {
+          "cohort_id": "ds005598_reward_motor",
+          "n_subjects": 36,
+          "n_pre": 1,
+          "n_eval": 1,
+          "pre_rms": [
+            0.01841,
+            0.0,
+            0.0071
+          ],
+          "empirical_sem_scaled": [
+            0.0368,
+            0.07271,
+            0.01104
+          ],
+          "final_scales": [
+            0.0368,
+            0.07271,
+            0.01104
+          ],
+          "single_baseline_alff_floor_applied": true
+        },
+        {
+          "cohort_id": "ds005598_visuomotor_rot",
+          "n_subjects": 36,
+          "n_pre": 1,
+          "n_eval": 1,
+          "pre_rms": [
+            0.02196,
+            0.0,
+            0.00766
+          ],
+          "empirical_sem_scaled": [
+            0.04531,
+            0.09525,
+            0.01209
+          ],
+          "final_scales": [
+            0.04531,
+            0.09525,
+            0.01209
+          ],
+          "single_baseline_alff_floor_applied": true
+        }
+      ],
+      "redistribution_diagnostics": [
+        {
+          "cohort_id": "ds006693_aOFC_cTBS",
+          "obs_rms_raw_intra": 0.03761,
+          "obs_rms_debiased_intra": 0.03087,
+          "noise_rms_intra": 0.02148,
+          "obs_rms_raw_cross": 0.04355,
+          "obs_rms_debiased_cross": 0.02419,
+          "noise_rms_cross": 0.03621
+        },
+        {
+          "cohort_id": "ds006693_pOFC_cTBS",
+          "obs_rms_raw_intra": 0.02922,
+          "obs_rms_debiased_intra": 0.00818,
+          "noise_rms_intra": 0.02805,
+          "obs_rms_raw_cross": 0.03564,
+          "obs_rms_debiased_cross": 0.00363,
+          "noise_rms_cross": 0.03546
+        },
+        {
+          "cohort_id": "ds005598_reward_motor",
+          "obs_rms_raw_intra": 0.03497,
+          "obs_rms_debiased_intra": 0.01844,
+          "noise_rms_intra": 0.02971,
+          "obs_rms_raw_cross": 0.04005,
+          "obs_rms_debiased_cross": 0.02466,
+          "noise_rms_cross": 0.03156
+        },
+        {
+          "cohort_id": "ds005598_visuomotor_rot",
+          "obs_rms_raw_intra": 0.05277,
+          "obs_rms_debiased_intra": 0.03559,
+          "noise_rms_intra": 0.03897,
+          "obs_rms_raw_cross": 0.04892,
+          "obs_rms_debiased_cross": 0.02497,
+          "noise_rms_cross": 0.04207
+        }
+      ],
+      "coupled_subset_summary": {
+        "bcm_prod": {
+          "effective_label": "bcm_prod",
+          "tau_theta": 56.0,
+          "chi2": 710.966,
+          "delta_chi2_vs_null": 6.645,
+          "bic": 722.738,
+          "delta_bic_vs_null": -5.128,
+          "r2_projected": 0.1503,
+          "weights": {
+            "bcm_prod": 0.1909,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        "bcm_recv": {
+          "effective_label": "bcm_recv",
+          "tau_theta": 56.0,
+          "chi2": 710.994,
+          "delta_chi2_vs_null": 6.616,
+          "bic": 722.767,
+          "delta_bic_vs_null": -5.157,
+          "r2_projected": 0.1545,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.3664,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        "bcm_send": {
+          "effective_label": "bcm_send",
+          "tau_theta": 56.0,
+          "chi2": 710.628,
+          "delta_chi2_vs_null": 6.982,
+          "bic": 722.401,
+          "delta_bic_vs_null": -4.79,
+          "r2_projected": 0.1603,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.4277,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        "het_norm": {
+          "effective_label": "no_rule",
+          "tau_theta": 7.0,
+          "chi2": 717.61,
+          "delta_chi2_vs_null": 0.0,
+          "bic": 717.61,
+          "delta_bic_vs_null": 0.0,
+          "r2_projected": 0.0,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        "local_gain": {
+          "effective_label": "no_rule",
+          "tau_theta": 7.0,
+          "chi2": 717.61,
+          "delta_chi2_vs_null": 0.0,
+          "bic": 717.61,
+          "delta_bic_vs_null": 0.0,
+          "r2_projected": 0.0,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        "bcm_prod+local_gain": {
+          "effective_label": "bcm_prod+local_gain",
+          "tau_theta": 56.0,
+          "chi2": 714.413,
+          "delta_chi2_vs_null": 3.198,
+          "bic": 735.185,
+          "delta_bic_vs_null": -17.575,
+          "r2_projected": 0.0656,
+          "weights": {
+            "bcm_prod": 0.3914,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 2.5
+          }
+        },
+        "bcm_recv+local_gain": {
+          "effective_label": "bcm_recv+local_gain",
+          "tau_theta": 56.0,
+          "chi2": 699.828,
+          "delta_chi2_vs_null": 17.783,
+          "bic": 720.6,
+          "delta_bic_vs_null": -2.99,
+          "r2_projected": 0.4421,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 1.7296,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 1.7416
+          }
+        },
+        "bcm_send+local_gain": {
+          "effective_label": "bcm_send+local_gain",
+          "tau_theta": 56.0,
+          "chi2": 695.654,
+          "delta_chi2_vs_null": 21.956,
+          "bic": 716.427,
+          "delta_bic_vs_null": 1.183,
+          "r2_projected": 0.4872,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 2.5,
+            "het_norm": 0.0,
+            "local_gain": 2.5
+          }
+        },
+        "het_norm+local_gain": {
+          "effective_label": "no_rule",
+          "tau_theta": 7.0,
+          "chi2": 717.61,
+          "delta_chi2_vs_null": 0.0,
+          "bic": 717.61,
+          "delta_bic_vs_null": 0.0,
+          "r2_projected": 0.0,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        "bcm_prod+het_norm": {
+          "effective_label": "bcm_prod",
+          "tau_theta": 56.0,
+          "chi2": 710.966,
+          "delta_chi2_vs_null": 6.645,
+          "bic": 722.738,
+          "delta_bic_vs_null": -5.128,
+          "r2_projected": 0.1503,
+          "weights": {
+            "bcm_prod": 0.1909,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        "bcm_prod+het_norm+local_gain": {
+          "effective_label": "bcm_prod+local_gain",
+          "tau_theta": 56.0,
+          "chi2": 714.413,
+          "delta_chi2_vs_null": 3.198,
+          "bic": 735.185,
+          "delta_bic_vs_null": -17.575,
+          "r2_projected": 0.0656,
+          "weights": {
+            "bcm_prod": 0.3914,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 2.5
+          }
+        }
+      },
+      "top_6_subsets": [
+        {
+          "label": "bcm_send+local_gain",
+          "k": 2,
+          "tau_theta": 56.0,
+          "bic": 716.427,
+          "chi2": 695.654,
+          "delta_chi2_vs_null": 21.956,
+          "r2_projected": 0.4872,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 2.5,
+            "het_norm": 0.0,
+            "local_gain": 2.5
+          }
+        },
+        {
+          "label": "no_rule",
+          "k": 0,
+          "tau_theta": 28.0,
+          "bic": 717.61,
+          "chi2": 717.61,
+          "delta_chi2_vs_null": -0.0,
+          "r2_projected": 0.0,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "bcm_recv+local_gain",
+          "k": 2,
+          "tau_theta": 56.0,
+          "bic": 720.6,
+          "chi2": 699.828,
+          "delta_chi2_vs_null": 17.782,
+          "r2_projected": 0.4421,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 1.7296,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 1.7416
+          }
+        },
+        {
+          "label": "bcm_send",
+          "k": 1,
+          "tau_theta": 56.0,
+          "bic": 722.401,
+          "chi2": 710.628,
+          "delta_chi2_vs_null": 6.982,
+          "r2_projected": 0.1603,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.4277,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "bcm_prod",
+          "k": 1,
+          "tau_theta": 56.0,
+          "bic": 722.738,
+          "chi2": 710.966,
+          "delta_chi2_vs_null": 6.644,
+          "r2_projected": 0.1503,
+          "weights": {
+            "bcm_prod": 0.1909,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "bcm_recv",
+          "k": 1,
+          "tau_theta": 56.0,
+          "bic": 722.767,
+          "chi2": 710.994,
+          "delta_chi2_vs_null": 6.616,
+          "r2_projected": 0.1545,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.3664,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        }
+      ]
+    }
+  },
+  "cohort_biophysics": {
+    "ds002766_cast": {
+      "obs_tgt_mean_dfc0": -0.0089,
+      "win_tgt_mean_dfc0": -0.01991,
+      "best_non_null_tgt_mean_dfc0": -0.02199,
+      "obs_intra_redistr_rms_debiased": 0.06392,
+      "obs_cross_redistr_rms_debiased": 0.06391,
+      "best_non_null_intra_redistr_rms": 0.02538,
+      "best_non_null_cross_redistr_rms": 0.02541
+    },
+    "ds007022_training": {
+      "obs_tgt_mean_dfc0": -0.00282,
+      "win_tgt_mean_dfc0": 0.00227,
+      "best_non_null_tgt_mean_dfc0": -0.00098,
+      "obs_intra_redistr_rms_debiased": 0.0134,
+      "obs_cross_redistr_rms_debiased": 0.01555,
+      "best_non_null_intra_redistr_rms": 0.00688,
+      "best_non_null_cross_redistr_rms": 0.00726
+    },
+    "scidata2025_rtms": {
+      "obs_tgt_mean_dfc0": 0.0318,
+      "win_tgt_mean_dfc0": 0.0,
+      "best_non_null_tgt_mean_dfc0": 0.00144,
+      "obs_intra_redistr_rms_debiased": 0.01354,
+      "obs_cross_redistr_rms_debiased": 0.02574,
+      "best_non_null_intra_redistr_rms": 0.00892,
+      "best_non_null_cross_redistr_rms": 0.00624
+    },
+    "ds006693_aOFC_cTBS": {
+      "obs_tgt_mean_dfc0": -0.02252,
+      "win_tgt_mean_dfc0": 0.0,
+      "best_non_null_tgt_mean_dfc0": -0.00192,
+      "obs_intra_redistr_rms_debiased": 0.03087,
+      "obs_cross_redistr_rms_debiased": 0.02419,
+      "best_non_null_intra_redistr_rms": 0.00187,
+      "best_non_null_cross_redistr_rms": 0.00228
+    },
+    "ds006693_pOFC_cTBS": {
+      "obs_tgt_mean_dfc0": 0.05153,
+      "win_tgt_mean_dfc0": 0.0,
+      "best_non_null_tgt_mean_dfc0": -0.00133,
+      "obs_intra_redistr_rms_debiased": 0.00818,
+      "obs_cross_redistr_rms_debiased": 0.00363,
+      "best_non_null_intra_redistr_rms": 0.00701,
+      "best_non_null_cross_redistr_rms": 0.00261
+    },
+    "ds005598_reward_motor": {
+      "obs_tgt_mean_dfc0": 0.03926,
+      "win_tgt_mean_dfc0": -0.00197,
+      "best_non_null_tgt_mean_dfc0": 0.00242,
+      "obs_intra_redistr_rms_debiased": 0.01844,
+      "obs_cross_redistr_rms_debiased": 0.02466,
+      "best_non_null_intra_redistr_rms": 0.01082,
+      "best_non_null_cross_redistr_rms": 0.01496
+    },
+    "ds005598_visuomotor_rot": {
+      "obs_tgt_mean_dfc0": 0.05095,
+      "win_tgt_mean_dfc0": -0.00256,
+      "best_non_null_tgt_mean_dfc0": 0.00015,
+      "obs_intra_redistr_rms_debiased": 0.03559,
+      "obs_cross_redistr_rms_debiased": 0.02497,
+      "best_non_null_intra_redistr_rms": 0.01122,
+      "best_non_null_cross_redistr_rms": 0.01253
+    }
+  },
+  "v4_v5_v6_progression": {
+    "v4_frozen_joint3": {
+      "status": "no_rule",
+      "winner": "no_rule",
+      "v_proj": 356491.4703,
+      "min_pair_sep": 0.91,
+      "best_non_null_r2_proj": 0.1812
+    },
+    "v5_frozen_joint3": {
+      "status": "no_rule",
+      "winner": "no_rule",
+      "best_tau_theta": 28.0,
+      "delta_bic_vs_null": 0.0,
+      "v_proj": 449.4438,
+      "min_pair_sep": 2.204,
+      "best_non_null_label": "het_norm",
+      "best_non_null_r2_proj": 0.5744,
+      "best_non_null_delta_chi2": 6.879,
+      "local_gain_ci95": [
+        0.0,
+        0.3422
+      ]
+    },
+    "v6_frozen_joint7": {
+      "status": "cannot_tell",
+      "winner": "cannot_tell",
+      "best_tau_theta": 28.0,
+      "delta_bic_vs_null": 0.0,
+      "v_proj": 489.9511,
+      "bic_penalty_per_param": 9.0,
+      "min_pair_sep": 2.357,
+      "best_non_null_label": "bcm_send",
+      "best_non_null_tau_theta": 56.0,
+      "best_non_null_r2_proj": 0.4535,
+      "best_non_null_delta_chi2": 11.404,
+      "passes_3sigma_ebic_bar": false,
+      "bootstrap_support_freq": {
+        "bcm_prod": 0.001,
+        "bcm_recv": 0.681,
+        "bcm_send": 0.694,
+        "het_norm": 0.059,
+        "local_gain": 0.197
+      }
+    }
+  }
+}

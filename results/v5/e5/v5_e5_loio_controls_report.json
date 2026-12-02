@@ -1,0 +1,654 @@
+{
+  "stage": "V5-E5",
+  "elapsed_sec": 1908.4,
+  "h8_v5_loio_transfer": {
+    "ds002766_cast": {
+      "trained_on": [
+        "ds007022_training",
+        "scidata2025_rtms"
+      ],
+      "transferred_status": "no_rule",
+      "transferred_label": "no_rule",
+      "transferred_tau_theta": 28.0,
+      "transferred_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.0,
+        "het_norm": 0.0,
+        "local_gain": 0.0
+      },
+      "heldout_whole_brain_dfc_mse_pred": 0.00144,
+      "heldout_whole_brain_dfc_mse_frozen": 0.00144,
+      "heldout_whole_brain_beats_frozen": false,
+      "heldout_dfc_cosine_sim": 0.1007,
+      "targeted_circuit_obs_mean_dfc": -0.0089,
+      "targeted_circuit_pred_mean_dfc": -0.01991,
+      "targeted_circuit_sign_match": true,
+      "targeted_circuit_mse_pred": 0.007476,
+      "targeted_circuit_mse_frozen": 0.007476,
+      "targeted_circuit_beats_frozen": false,
+      "redistribution_intra_obs_unbiased_var": 0.004086,
+      "redistribution_intra_pred_var": 0.0,
+      "redistribution_intra_beats_frozen": false,
+      "best_non_null_diagnostic": {
+        "label": "het_norm",
+        "tau_theta": 56.0,
+        "weights": {
+          "bcm_prod": 0.0,
+          "bcm_recv": 0.0,
+          "bcm_send": 0.0,
+          "het_norm": 1.4974,
+          "local_gain": 0.0
+        },
+        "wb_mse": 0.001451,
+        "wb_beats_frozen": false,
+        "tgt_mean_pred": -0.01981,
+        "tgt_sign_match": true,
+        "tgt_mse": 0.007522,
+        "tgt_beats_frozen": false,
+        "cos_sim": 0.0689,
+        "redistr_intra_var": -0.0,
+        "redistr_beats_frozen": false
+      },
+      "v4_reference_tgt_beats_frozen": false
+    },
+    "ds007022_training": {
+      "trained_on": [
+        "ds002766_cast",
+        "scidata2025_rtms"
+      ],
+      "transferred_status": "no_rule",
+      "transferred_label": "no_rule",
+      "transferred_tau_theta": 28.0,
+      "transferred_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.0,
+        "het_norm": 0.0,
+        "local_gain": 0.0
+      },
+      "heldout_whole_brain_dfc_mse_pred": 0.000983,
+      "heldout_whole_brain_dfc_mse_frozen": 0.000983,
+      "heldout_whole_brain_beats_frozen": false,
+      "heldout_dfc_cosine_sim": 0.1264,
+      "targeted_circuit_obs_mean_dfc": -0.00282,
+      "targeted_circuit_pred_mean_dfc": 0.00227,
+      "targeted_circuit_sign_match": false,
+      "targeted_circuit_mse_pred": 0.000916,
+      "targeted_circuit_mse_frozen": 0.000916,
+      "targeted_circuit_beats_frozen": false,
+      "redistribution_intra_obs_unbiased_var": 0.00018,
+      "redistribution_intra_pred_var": 0.0,
+      "redistribution_intra_beats_frozen": false,
+      "best_non_null_diagnostic": {
+        "label": "bcm_prod+local_gain",
+        "tau_theta": 56.0,
+        "weights": {
+          "bcm_prod": 1.8375,
+          "bcm_recv": 0.0,
+          "bcm_send": 0.0,
+          "het_norm": 0.0,
+          "local_gain": 2.5
+        },
+        "wb_mse": 0.004556,
+        "wb_beats_frozen": false,
+        "tgt_mean_pred": -0.06933,
+        "tgt_sign_match": true,
+        "tgt_mse": 0.006736,
+        "tgt_beats_frozen": false,
+        "cos_sim": 0.0746,
+        "redistr_intra_var": 0.000999,
+        "redistr_beats_frozen": false
+      },
+      "v4_reference_tgt_beats_frozen": false
+    },
+    "scidata2025_rtms": {
+      "trained_on": [
+        "ds002766_cast",
+        "ds007022_training"
+      ],
+      "transferred_status": "no_rule",
+      "transferred_label": "no_rule",
+      "transferred_tau_theta": 28.0,
+      "transferred_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.0,
+        "het_norm": 0.0,
+        "local_gain": 0.0
+      },
+      "heldout_whole_brain_dfc_mse_pred": 0.003294,
+      "heldout_whole_brain_dfc_mse_frozen": 0.003294,
+      "heldout_whole_brain_beats_frozen": false,
+      "heldout_dfc_cosine_sim": 0.0,
+      "targeted_circuit_obs_mean_dfc": 0.0318,
+      "targeted_circuit_pred_mean_dfc": 0.0,
+      "targeted_circuit_sign_match": false,
+      "targeted_circuit_mse_pred": 0.003402,
+      "targeted_circuit_mse_frozen": 0.003402,
+      "targeted_circuit_beats_frozen": false,
+      "redistribution_intra_obs_unbiased_var": 0.000183,
+      "redistribution_intra_pred_var": 0.0,
+      "redistribution_intra_beats_frozen": false,
+      "best_non_null_diagnostic": {
+        "label": "het_norm",
+        "tau_theta": 14.0,
+        "weights": {
+          "bcm_prod": 0.0,
+          "bcm_recv": 0.0,
+          "bcm_send": 0.0,
+          "het_norm": 1.4972,
+          "local_gain": 0.0
+        },
+        "wb_mse": 0.003296,
+        "wb_beats_frozen": false,
+        "tgt_mean_pred": -0.0005,
+        "tgt_sign_match": false,
+        "tgt_mse": 0.003408,
+        "tgt_beats_frozen": false,
+        "cos_sim": -0.016,
+        "redistr_intra_var": 2e-06,
+        "redistr_beats_frozen": true
+      },
+      "v4_reference_tgt_beats_frozen": false
+    }
+  },
+  "sanity_controls": {
+    "ds007022_control_arm_inversion": {
+      "status": "no_rule",
+      "predicted_label": "no_rule",
+      "predicted_support": [],
+      "best_tau_theta": 28.0,
+      "best_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.0,
+        "het_norm": 0.0,
+        "local_gain": 0.0
+      },
+      "best_subset_bic": 113.303,
+      "null_bic": 113.303,
+      "delta_bic_vs_null": 0.0,
+      "runner_up_label": "het_norm",
+      "delta_bic_vs_runner_up": 3.18,
+      "tied_candidates": [
+        "no_rule"
+      ],
+      "projected_noise_var": 407.2311,
+      "bic_penalty_per_param": 9.0,
+      "bootstrap_ci_95": {
+        "bcm_prod": [
+          0.0,
+          0.0
+        ],
+        "bcm_recv": [
+          0.0,
+          0.1525
+        ],
+        "bcm_send": [
+          0.0,
+          0.2255
+        ],
+        "het_norm": [
+          0.0,
+          1.5752
+        ],
+        "local_gain": [
+          0.0,
+          0.5044
+        ]
+      },
+      "bootstrap_support_freq": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.044,
+        "bcm_send": 0.097,
+        "het_norm": 0.883,
+        "local_gain": 0.427
+      },
+      "tau_theta_bootstrap_ci_95": [
+        7.0,
+        56.0
+      ],
+      "tau_theta_bootstrap_probs": {
+        "7.0d": 0.577,
+        "14.0d": 0.073,
+        "28.0d": 0.03,
+        "56.0d": 0.32
+      },
+      "tau_theta_profile_bic": {
+        "7.0d": 113.303,
+        "14.0d": 113.303,
+        "28.0d": 113.303,
+        "56.0d": 113.303
+      },
+      "pairwise_separations_10": {
+        "bcm_prod_vs_bcm_recv": 1.54,
+        "bcm_prod_vs_bcm_send": 1.498,
+        "bcm_prod_vs_het_norm": 2.23,
+        "bcm_prod_vs_local_gain": 2.807,
+        "bcm_recv_vs_bcm_send": 2.738,
+        "bcm_recv_vs_het_norm": 2.147,
+        "bcm_recv_vs_local_gain": 3.466,
+        "bcm_send_vs_het_norm": 2.327,
+        "bcm_send_vs_local_gain": 2.636,
+        "het_norm_vs_local_gain": 2.439
+      },
+      "min_pair_sep": 1.498,
+      "worst_pair": "bcm_prod_vs_bcm_send",
+      "channel_scale_diagnostics": [
+        {
+          "cohort_id": "ds007022_control_null",
+          "n_subjects": 10,
+          "n_pre": 1,
+          "n_eval": 3,
+          "pre_rms": [
+            0.03173,
+            0.0,
+            0.01145
+          ],
+          "empirical_sem_scaled": [
+            0.07301,
+            0.21941,
+            0.02288
+          ],
+          "final_scales": [
+            0.07301,
+            0.21941,
+            0.02288
+          ],
+          "single_baseline_alff_floor_applied": true
+        }
+      ],
+      "redistribution_diagnostics": [
+        {
+          "cohort_id": "ds007022_control_null",
+          "obs_rms_raw_intra": 0.03362,
+          "obs_rms_debiased_intra": 0.01025,
+          "noise_rms_intra": 0.03202,
+          "obs_rms_raw_cross": 0.04261,
+          "obs_rms_debiased_cross": 0.01759,
+          "noise_rms_cross": 0.03882
+        }
+      ],
+      "top_6_subsets": [
+        {
+          "label": "no_rule",
+          "k": 0,
+          "tau_theta": 28.0,
+          "bic": 113.303,
+          "chi2": 113.303,
+          "r2_projected": 0.0,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "het_norm",
+          "k": 1,
+          "tau_theta": 14.0,
+          "bic": 116.483,
+          "chi2": 107.483,
+          "r2_projected": 0.6902,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 1.529,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "local_gain",
+          "k": 1,
+          "tau_theta": 14.0,
+          "bic": 119.739,
+          "chi2": 110.739,
+          "r2_projected": 0.2778,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.3787
+          }
+        },
+        {
+          "label": "bcm_send",
+          "k": 1,
+          "tau_theta": 7.0,
+          "bic": 122.467,
+          "chi2": 110.694,
+          "r2_projected": 0.312,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.2875,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "bcm_prod",
+          "k": 1,
+          "tau_theta": 7.0,
+          "bic": 122.589,
+          "chi2": 110.816,
+          "r2_projected": 0.2959,
+          "weights": {
+            "bcm_prod": 0.1394,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "bcm_recv",
+          "k": 1,
+          "tau_theta": 28.0,
+          "bic": 122.932,
+          "chi2": 111.16,
+          "r2_projected": 0.2557,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.4379,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        }
+      ]
+    },
+    "ds007022_control_zero_fa_pass": true,
+    "scidata2025_motor_control_inversion": {
+      "status": "no_rule",
+      "predicted_label": "no_rule",
+      "predicted_support": [],
+      "best_tau_theta": 28.0,
+      "best_weights": {
+        "bcm_prod": 0.0,
+        "bcm_recv": 0.0,
+        "bcm_send": 0.0,
+        "het_norm": 0.0,
+        "local_gain": 0.0
+      },
+      "best_subset_bic": 438.825,
+      "null_bic": 438.825,
+      "delta_bic_vs_null": 0.0,
+      "runner_up_label": "bcm_send",
+      "delta_bic_vs_runner_up": 7.053,
+      "tied_candidates": [
+        "no_rule"
+      ],
+      "projected_noise_var": 113.7576,
+      "bic_penalty_per_param": 9.0,
+      "bootstrap_ci_95": {
+        "bcm_prod": [
+          0.0,
+          0.2758
+        ],
+        "bcm_recv": [
+          0.0,
+          0.0236
+        ],
+        "bcm_send": [
+          1.5263,
+          2.5
+        ],
+        "het_norm": [
+          2.2897,
+          2.5
+        ],
+        "local_gain": [
+          0.0,
+          0.4763
+        ]
+      },
+      "bootstrap_support_freq": {
+        "bcm_prod": 0.04,
+        "bcm_recv": 0.017,
+        "bcm_send": 0.98,
+        "het_norm": 1.0,
+        "local_gain": 0.067
+      },
+      "tau_theta_bootstrap_ci_95": [
+        7.0,
+        56.0
+      ],
+      "tau_theta_bootstrap_probs": {
+        "7.0d": 0.056,
+        "14.0d": 0.203,
+        "28.0d": 0.196,
+        "56.0d": 0.545
+      },
+      "tau_theta_profile_bic": {
+        "7.0d": 438.825,
+        "14.0d": 438.825,
+        "28.0d": 438.825,
+        "56.0d": 438.825
+      },
+      "pairwise_separations_10": {
+        "bcm_prod_vs_bcm_recv": 0.327,
+        "bcm_prod_vs_bcm_send": 0.331,
+        "bcm_prod_vs_het_norm": 0.385,
+        "bcm_prod_vs_local_gain": 0.951,
+        "bcm_recv_vs_bcm_send": 0.596,
+        "bcm_recv_vs_het_norm": 0.385,
+        "bcm_recv_vs_local_gain": 0.951,
+        "bcm_send_vs_het_norm": 0.385,
+        "bcm_send_vs_local_gain": 0.951,
+        "het_norm_vs_local_gain": 0.346
+      },
+      "min_pair_sep": 0.327,
+      "worst_pair": "bcm_prod_vs_bcm_recv",
+      "channel_scale_diagnostics": [
+        {
+          "cohort_id": "scidata2025_motor_control",
+          "n_subjects": 15,
+          "n_pre": 1,
+          "n_eval": 1,
+          "pre_rms": [
+            0.03097,
+            0.0,
+            0.01022
+          ],
+          "empirical_sem_scaled": [
+            0.06012,
+            0.14363,
+            0.02069
+          ],
+          "final_scales": [
+            0.06012,
+            0.14363,
+            0.02069
+          ],
+          "single_baseline_alff_floor_applied": true
+        }
+      ],
+      "redistribution_diagnostics": [
+        {
+          "cohort_id": "scidata2025_motor_control",
+          "obs_rms_raw_intra": 0.05014,
+          "obs_rms_debiased_intra": 0.02149,
+          "noise_rms_intra": 0.0453,
+          "obs_rms_raw_cross": 0.06056,
+          "obs_rms_debiased_cross": 0.02128,
+          "noise_rms_cross": 0.05669
+        }
+      ],
+      "top_6_subsets": [
+        {
+          "label": "no_rule",
+          "k": 0,
+          "tau_theta": 28.0,
+          "bic": 438.825,
+          "chi2": 438.825,
+          "r2_projected": 0.0,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "bcm_send",
+          "k": 1,
+          "tau_theta": 56.0,
+          "bic": 445.878,
+          "chi2": 434.105,
+          "r2_projected": 0.285,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.8057,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "bcm_prod",
+          "k": 1,
+          "tau_theta": 56.0,
+          "bic": 446.611,
+          "chi2": 434.838,
+          "r2_projected": 0.241,
+          "weights": {
+            "bcm_prod": 0.3383,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "het_norm",
+          "k": 1,
+          "tau_theta": 7.0,
+          "bic": 447.676,
+          "chi2": 438.676,
+          "r2_projected": 0.0128,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 0.0,
+            "het_norm": 2.5,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "bcm_recv",
+          "k": 1,
+          "tau_theta": 14.0,
+          "bic": 448.708,
+          "chi2": 436.935,
+          "r2_projected": 0.1284,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.6391,
+            "bcm_send": 0.0,
+            "het_norm": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "bcm_send+het_norm",
+          "k": 2,
+          "tau_theta": 7.0,
+          "bic": 457.75,
+          "chi2": 436.978,
+          "r2_projected": 0.2645,
+          "weights": {
+            "bcm_prod": 0.0,
+            "bcm_recv": 0.0,
+            "bcm_send": 2.5,
+            "het_norm": 2.5,
+            "local_gain": 0.0
+          }
+        }
+      ]
+    },
+    "scidata2025_motor_control_zero_fa_pass": true,
+    "msc_patch3_false_alarms": "1/8",
+    "msc_patch3_zero_fa_pass": false,
+    "msc_patch3_per_subject": [
+      {
+        "subject": "sub-MSC01",
+        "n_sessions": 6,
+        "pre_sm1_fc0": 0.5644,
+        "pseudo_cast_sm1_fc0": 0.5574,
+        "delta_sm1_fc0": -0.0069,
+        "false_alarm": false
+      },
+      {
+        "subject": "sub-MSC03",
+        "n_sessions": 6,
+        "pre_sm1_fc0": 0.4991,
+        "pseudo_cast_sm1_fc0": 0.4933,
+        "delta_sm1_fc0": -0.0058,
+        "false_alarm": false
+      },
+      {
+        "subject": "sub-MSC04",
+        "n_sessions": 6,
+        "pre_sm1_fc0": 0.6413,
+        "pseudo_cast_sm1_fc0": 0.7227,
+        "delta_sm1_fc0": 0.0814,
+        "false_alarm": false
+      },
+      {
+        "subject": "sub-MSC05",
+        "n_sessions": 6,
+        "pre_sm1_fc0": 0.5671,
+        "pseudo_cast_sm1_fc0": 0.5834,
+        "delta_sm1_fc0": 0.0164,
+        "false_alarm": false
+      },
+      {
+        "subject": "sub-MSC07",
+        "n_sessions": 6,
+        "pre_sm1_fc0": 0.7022,
+        "pseudo_cast_sm1_fc0": 0.5846,
+        "delta_sm1_fc0": -0.1175,
+        "false_alarm": false
+      },
+      {
+        "subject": "sub-MSC08",
+        "n_sessions": 6,
+        "pre_sm1_fc0": 0.4892,
+        "pseudo_cast_sm1_fc0": 0.1466,
+        "delta_sm1_fc0": -0.3425,
+        "false_alarm": true
+      },
+      {
+        "subject": "sub-MSC09",
+        "n_sessions": 6,
+        "pre_sm1_fc0": 0.447,
+        "pseudo_cast_sm1_fc0": 0.4211,
+        "delta_sm1_fc0": -0.0259,
+        "false_alarm": false
+      },
+      {
+        "subject": "sub-MSC10",
+        "n_sessions": 6,
+        "pre_sm1_fc0": 0.5005,
+        "pseudo_cast_sm1_fc0": 0.5476,
+        "delta_sm1_fc0": 0.0471,
+        "false_alarm": false
+      }
+    ]
+  },
+  "summary": {
+    "h8_v5_wb_beats_frozen_folds": "0/3",
+    "h8_v5_tgt_beats_frozen_folds": "0/3",
+    "h8_v5_pass": false,
+    "ds007022_control_pass": true,
+    "scidata2025_control_pass": true,
+    "msc_patch3_clean_subjects": "7/8"
+  }
+}

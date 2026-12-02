@@ -1,0 +1,165 @@
+{
+  "stage": "V7-E2",
+  "reused_training_adapters_read_only": [
+    "results/v4/e2/adapters/",
+    "results/v6/e2/adapters/"
+  ],
+  "n_included_external_arms": 5,
+  "n_excluded_pre_freeze_arms": 1,
+  "arm_group_heldout": {
+    "ds008064/trd_rtms": {
+      "subject": "trd_rtms_GROUP",
+      "cohort": "ds008064",
+      "tr_sec": 3.0,
+      "n_rois": 200,
+      "n_fit_frames": 1424,
+      "n_test_frames": 1351,
+      "heldout_whole_brain_fc0_r": 0.939,
+      "heldout_homotopic_mean_abs_err": 0.0512,
+      "heldout_homotopic_signed_err": -0.0319,
+      "heldout_primary_edge_emp": 0.6894,
+      "heldout_primary_edge_mod": 0.6008,
+      "heldout_primary_edge_abs_err": 0.0886,
+      "heldout_fc_lag_r": 0.9022,
+      "max_real_eig_J0": -0.1451,
+      "min_eig_Sigma_in0": 0.027406,
+      "psd_clip_energy_frac": 0.0,
+      "gate_pass": true
+    },
+    "ds001927/fro": {
+      "subject": "fro_GROUP",
+      "cohort": "ds001927",
+      "tr_sec": 1.25,
+      "n_rois": 200,
+      "n_fit_frames": 6757,
+      "n_test_frames": 6625,
+      "heldout_whole_brain_fc0_r": 0.958,
+      "heldout_homotopic_mean_abs_err": 0.0414,
+      "heldout_homotopic_signed_err": -0.0241,
+      "heldout_primary_edge_emp": 0.7007,
+      "heldout_primary_edge_mod": 0.7007,
+      "heldout_primary_edge_abs_err": 0.0001,
+      "heldout_fc_lag_r": 0.9557,
+      "max_real_eig_J0": -0.081,
+      "min_eig_Sigma_in0": 0.023989,
+      "psd_clip_energy_frac": 0.0,
+      "gate_pass": true
+    },
+    "ds001927/occ": {
+      "subject": "occ_GROUP",
+      "cohort": "ds001927",
+      "tr_sec": 1.25,
+      "n_rois": 200,
+      "n_fit_frames": 6735,
+      "n_test_frames": 6621,
+      "heldout_whole_brain_fc0_r": 0.9595,
+      "heldout_homotopic_mean_abs_err": 0.0656,
+      "heldout_homotopic_signed_err": -0.0639,
+      "heldout_primary_edge_emp": 0.7124,
+      "heldout_primary_edge_mod": 0.6794,
+      "heldout_primary_edge_abs_err": 0.0331,
+      "heldout_fc_lag_r": 0.956,
+      "max_real_eig_J0": -0.081,
+      "min_eig_Sigma_in0": 0.024679,
+      "psd_clip_energy_frac": 0.0,
+      "gate_pass": true
+    },
+    "ds001927/ctr": {
+      "subject": "ctr_GROUP",
+      "cohort": "ds001927",
+      "tr_sec": 1.25,
+      "n_rois": 200,
+      "n_fit_frames": 6725,
+      "n_test_frames": 6638,
+      "heldout_whole_brain_fc0_r": 0.9642,
+      "heldout_homotopic_mean_abs_err": 0.0339,
+      "heldout_homotopic_signed_err": 0.007,
+      "heldout_primary_edge_emp": 0.715,
+      "heldout_primary_edge_mod": 0.7257,
+      "heldout_primary_edge_abs_err": 0.0107,
+      "heldout_fc_lag_r": 0.9605,
+      "max_real_eig_J0": -0.0811,
+      "min_eig_Sigma_in0": 0.024965,
+      "psd_clip_energy_frac": 0.0,
+      "gate_pass": true
+    },
+    "ds000201/full_sleep": {
+      "subject": "full_sleep_GROUP",
+      "cohort": "ds000201",
+      "tr_sec": 2.5,
+      "n_rois": 200,
+      "n_fit_frames": 7094,
+      "n_test_frames": 6907,
+      "heldout_whole_brain_fc0_r": 0.9738,
+      "heldout_homotopic_mean_abs_err": 0.0389,
+      "heldout_homotopic_signed_err": -0.0329,
+      "heldout_primary_edge_emp": 0.6792,
+      "heldout_primary_edge_mod": 0.6375,
+      "heldout_primary_edge_abs_err": 0.0417,
+      "heldout_fc_lag_r": 0.9627,
+      "max_real_eig_J0": -0.1079,
+      "min_eig_Sigma_in0": 0.031086,
+      "psd_clip_energy_frac": 0.0,
+      "gate_pass": true
+    }
+  },
+  "excluded_pre_freeze_arms": {
+    "ds004101/neurofeedback": {
+      "subject": "neurofeedback_GROUP",
+      "cohort": "ds004101",
+      "tr_sec": 2.4,
+      "n_rois": 200,
+      "n_fit_frames": 529,
+      "n_test_frames": 532,
+      "heldout_whole_brain_fc0_r": 0.748,
+      "heldout_homotopic_mean_abs_err": 0.1105,
+      "heldout_homotopic_signed_err": -0.0684,
+      "heldout_primary_edge_emp": 0.5457,
+      "heldout_primary_edge_mod": 0.4484,
+      "heldout_primary_edge_abs_err": 0.0973,
+      "heldout_fc_lag_r": 0.6897,
+      "max_real_eig_J0": -0.0964,
+      "min_eig_Sigma_in0": 0.0001,
+      "psd_clip_energy_frac": 0.0056,
+      "gate_pass": false,
+      "exclusion_stage": "V7-E2_PRE_FREEZE_BASELINE_GATE",
+      "exclusion_reason": "Optional supplementary cohort failed pre-freeze baseline reliability gate strictly on pre-intervention scans (n=6, n_fit_frames=529, heldout FC0 r=0.7480 < 0.85, Homo MAE=0.1105 > 0.08, PSD clip=0.0056). Excluded strictly pre-freeze; post-intervention scans NEVER opened."
+    }
+  },
+  "arm_indiv_summaries": {
+    "ds008064/trd_rtms": {
+      "n_subjects": 15,
+      "mean_heldout_fc0_r": 0.6981,
+      "mean_homotopic_mae": 0.1612
+    },
+    "ds001927/fro": {
+      "n_subjects": 23,
+      "mean_heldout_fc0_r": 0.702,
+      "mean_homotopic_mae": 0.1437
+    },
+    "ds001927/occ": {
+      "n_subjects": 23,
+      "mean_heldout_fc0_r": 0.7134,
+      "mean_homotopic_mae": 0.159
+    },
+    "ds001927/ctr": {
+      "n_subjects": 23,
+      "mean_heldout_fc0_r": 0.6994,
+      "mean_homotopic_mae": 0.1502
+    },
+    "ds000201/full_sleep": {
+      "n_subjects": 78,
+      "mean_heldout_fc0_r": 0.6313,
+      "mean_homotopic_mae": 0.1908
+    }
+  },
+  "elapsed_sec": 48.6,
+  "gates_summary": {
+    "n_arms_pass": "5/5",
+    "n_primary_spec_arms_pass": "5/5",
+    "excluded_pre_freeze": [
+      "ds004101/neurofeedback"
+    ],
+    "all_v7_e2_gates_pass": true
+  }
+}

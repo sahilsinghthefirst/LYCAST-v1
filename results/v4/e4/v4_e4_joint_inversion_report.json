@@ -1,0 +1,430 @@
+{
+  "stage": "V4-E4",
+  "cohorts_included": [
+    "ds002766_cast",
+    "ds007022_training",
+    "scidata2025_rtms"
+  ],
+  "basis_rules": [
+    "product",
+    "receiving",
+    "sending",
+    "global",
+    "local_gain"
+  ],
+  "joint_result": {
+    "status": "no_rule",
+    "predicted_label": "no_rule",
+    "predicted_support": [],
+    "best_weights": {
+      "product": 0.0,
+      "receiving": 0.0,
+      "sending": 0.0,
+      "global": 0.0,
+      "local_gain": 0.0
+    },
+    "best_subset_bic": 105.401,
+    "null_bic": 105.401,
+    "delta_bic_vs_null": 0.0,
+    "runner_up_label": "local_gain",
+    "delta_bic_vs_runner_up": 6.263,
+    "tied_candidates": [
+      "no_rule"
+    ],
+    "projected_noise_var": 356491.4703,
+    "bic_penalty_per_param": 9.0,
+    "bootstrap_ci_95": {
+      "product": [
+        0.0,
+        0.0
+      ],
+      "receiving": [
+        0.0,
+        0.6889
+      ],
+      "sending": [
+        0.0,
+        0.5204
+      ],
+      "global": [
+        0.0,
+        1.895
+      ],
+      "local_gain": [
+        0.1985,
+        0.5368
+      ]
+    },
+    "bootstrap_support_freq": {
+      "product": 0.0,
+      "receiving": 0.657,
+      "sending": 0.412,
+      "global": 0.938,
+      "local_gain": 1.0
+    },
+    "pairwise_separations_10": {
+      "product_vs_receiving": 0.91,
+      "product_vs_sending": 1.03,
+      "product_vs_global": 2.894,
+      "product_vs_local_gain": 13.907,
+      "receiving_vs_sending": 1.692,
+      "receiving_vs_global": 3.02,
+      "receiving_vs_local_gain": 7.095,
+      "sending_vs_global": 2.671,
+      "sending_vs_local_gain": 5.463,
+      "global_vs_local_gain": 3.332
+    },
+    "min_pair_sep": 0.91,
+    "worst_pair": "product_vs_receiving",
+    "top_5_subsets": [
+      {
+        "label": "no_rule",
+        "k": 0,
+        "bic": 105.401,
+        "chi2": 105.401,
+        "r2_projected": 0.0,
+        "weights": {
+          "product": 0.0,
+          "receiving": 0.0,
+          "sending": 0.0,
+          "global": 0.0,
+          "local_gain": 0.0
+        }
+      },
+      {
+        "label": "local_gain",
+        "k": 1,
+        "bic": 111.664,
+        "chi2": 102.664,
+        "r2_projected": 0.1812,
+        "weights": {
+          "product": 0.0,
+          "receiving": 0.0,
+          "sending": 0.0,
+          "global": 0.0,
+          "local_gain": 0.1369
+        }
+      },
+      {
+        "label": "global",
+        "k": 1,
+        "bic": 111.741,
+        "chi2": 102.741,
+        "r2_projected": 0.1369,
+        "weights": {
+          "product": 0.0,
+          "receiving": 0.0,
+          "sending": 0.0,
+          "global": 0.3209,
+          "local_gain": 0.0
+        }
+      },
+      {
+        "label": "global+local_gain",
+        "k": 2,
+        "bic": 112.815,
+        "chi2": 94.815,
+        "r2_projected": 0.589,
+        "weights": {
+          "product": 0.0,
+          "receiving": 0.0,
+          "sending": 0.0,
+          "global": 0.9449,
+          "local_gain": 0.2726
+        }
+      },
+      {
+        "label": "sending+local_gain",
+        "k": 2,
+        "bic": 116.38,
+        "chi2": 98.38,
+        "r2_projected": 0.416,
+        "weights": {
+          "product": 0.0,
+          "receiving": 0.0,
+          "sending": 1.3526,
+          "global": 0.0,
+          "local_gain": 0.5148
+        }
+      }
+    ]
+  },
+  "ablations": {
+    "cast_only": {
+      "status": "identified",
+      "predicted_label": "global",
+      "predicted_support": [
+        "global"
+      ],
+      "best_weights": {
+        "product": 0.0,
+        "receiving": 0.0,
+        "sending": 0.0,
+        "global": 2.4187,
+        "local_gain": 0.0
+      },
+      "best_subset_bic": 455.728,
+      "null_bic": 473.498,
+      "delta_bic_vs_null": 17.77,
+      "runner_up_label": "product+global",
+      "delta_bic_vs_runner_up": 2.234,
+      "tied_candidates": [
+        "global"
+      ],
+      "projected_noise_var": 328.0303,
+      "bic_penalty_per_param": 9.0,
+      "bootstrap_ci_95": {
+        "product": [
+          0.0,
+          1.1899
+        ],
+        "receiving": [
+          0.0,
+          0.9929
+        ],
+        "sending": [
+          0.0,
+          0.5258
+        ],
+        "global": [
+          0.5723,
+          2.5
+        ],
+        "local_gain": [
+          0.4694,
+          2.3785
+        ]
+      },
+      "bootstrap_support_freq": {
+        "product": 0.723,
+        "receiving": 0.718,
+        "sending": 0.03,
+        "global": 1.0,
+        "local_gain": 1.0
+      },
+      "pairwise_separations_10": {
+        "product_vs_receiving": 0.997,
+        "product_vs_sending": 1.007,
+        "product_vs_global": 1.922,
+        "product_vs_local_gain": 10.004,
+        "receiving_vs_sending": 1.904,
+        "receiving_vs_global": 2.382,
+        "receiving_vs_local_gain": 6.64,
+        "sending_vs_global": 1.923,
+        "sending_vs_local_gain": 6.99,
+        "global_vs_local_gain": 6.916
+      },
+      "min_pair_sep": 0.997,
+      "worst_pair": "product_vs_receiving",
+      "top_5_subsets": [
+        {
+          "label": "global",
+          "k": 1,
+          "bic": 455.728,
+          "chi2": 446.728,
+          "r2_projected": 0.6467,
+          "weights": {
+            "product": 0.0,
+            "receiving": 0.0,
+            "sending": 0.0,
+            "global": 2.4187,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "product+global",
+          "k": 2,
+          "bic": 457.962,
+          "chi2": 439.962,
+          "r2_projected": 0.8386,
+          "weights": {
+            "product": 0.598,
+            "receiving": 0.0,
+            "sending": 0.0,
+            "global": 1.3627,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "receiving+global",
+          "k": 2,
+          "bic": 459.108,
+          "chi2": 441.108,
+          "r2_projected": 0.8107,
+          "weights": {
+            "product": 0.0,
+            "receiving": 0.7041,
+            "sending": 0.0,
+            "global": 1.7926,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "sending+global",
+          "k": 2,
+          "bic": 461.371,
+          "chi2": 443.371,
+          "r2_projected": 0.7431,
+          "weights": {
+            "product": 0.0,
+            "receiving": 0.0,
+            "sending": 1.0567,
+            "global": 1.4445,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "sending",
+          "k": 1,
+          "bic": 462.006,
+          "chi2": 453.006,
+          "r2_projected": 0.5596,
+          "weights": {
+            "product": 0.0,
+            "receiving": 0.0,
+            "sending": 2.5,
+            "global": 0.0,
+            "local_gain": 0.0
+          }
+        }
+      ]
+    },
+    "cast_plus_training": {
+      "status": "no_rule",
+      "predicted_label": "no_rule",
+      "predicted_support": [],
+      "best_weights": {
+        "product": 0.0,
+        "receiving": 0.0,
+        "sending": 0.0,
+        "global": 0.0,
+        "local_gain": 0.0
+      },
+      "best_subset_bic": 21.869,
+      "null_bic": 21.869,
+      "delta_bic_vs_null": 0.0,
+      "runner_up_label": "local_gain",
+      "delta_bic_vs_runner_up": 3.735,
+      "tied_candidates": [
+        "no_rule"
+      ],
+      "projected_noise_var": 340706.2592,
+      "bic_penalty_per_param": 9.0,
+      "bootstrap_ci_95": {
+        "product": [
+          0.0,
+          0.1312
+        ],
+        "receiving": [
+          0.0,
+          0.1852
+        ],
+        "sending": [
+          0.0,
+          0.5523
+        ],
+        "global": [
+          0.0,
+          1.7147
+        ],
+        "local_gain": [
+          0.1877,
+          0.3865
+        ]
+      },
+      "bootstrap_support_freq": {
+        "product": 0.041,
+        "receiving": 0.043,
+        "sending": 0.586,
+        "global": 0.826,
+        "local_gain": 0.999
+      },
+      "pairwise_separations_10": {
+        "product_vs_receiving": 0.858,
+        "product_vs_sending": 1.0,
+        "product_vs_global": 2.939,
+        "product_vs_local_gain": 14.112,
+        "receiving_vs_sending": 1.631,
+        "receiving_vs_global": 3.065,
+        "receiving_vs_local_gain": 7.165,
+        "sending_vs_global": 2.715,
+        "sending_vs_local_gain": 5.55,
+        "global_vs_local_gain": 3.386
+      },
+      "min_pair_sep": 0.858,
+      "worst_pair": "product_vs_receiving",
+      "top_5_subsets": [
+        {
+          "label": "no_rule",
+          "k": 0,
+          "bic": 21.869,
+          "chi2": 21.869,
+          "r2_projected": 0.0,
+          "weights": {
+            "product": 0.0,
+            "receiving": 0.0,
+            "sending": 0.0,
+            "global": 0.0,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "local_gain",
+          "k": 1,
+          "bic": 25.604,
+          "chi2": 16.604,
+          "r2_projected": 0.529,
+          "weights": {
+            "product": 0.0,
+            "receiving": 0.0,
+            "sending": 0.0,
+            "global": 0.0,
+            "local_gain": 0.2062
+          }
+        },
+        {
+          "label": "global",
+          "k": 1,
+          "bic": 30.013,
+          "chi2": 21.013,
+          "r2_projected": 0.0889,
+          "weights": {
+            "product": 0.0,
+            "receiving": 0.0,
+            "sending": 0.0,
+            "global": 0.2152,
+            "local_gain": 0.0
+          }
+        },
+        {
+          "label": "global+local_gain",
+          "k": 2,
+          "bic": 30.129,
+          "chi2": 12.129,
+          "r2_projected": 0.9904,
+          "weights": {
+            "product": 0.0,
+            "receiving": 0.0,
+            "sending": 0.0,
+            "global": 0.8487,
+            "local_gain": 0.2833
+          }
+        },
+        {
+          "label": "sending+local_gain",
+          "k": 2,
+          "bic": 32.065,
+          "chi2": 14.065,
+          "r2_projected": 0.8103,
+          "weights": {
+            "product": 0.0,
+            "receiving": 0.0,
+            "sending": 1.2354,
+            "global": 0.0,
+            "local_gain": 0.5175
+          }
+        }
+      ]
+    }
+  }
+}

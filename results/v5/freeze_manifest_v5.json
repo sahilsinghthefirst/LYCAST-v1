@@ -1,0 +1,87 @@
+{
+  "version": "V5",
+  "frozen_utc": "2026-11-29T04:40:56.095631+00:00",
+  "locked_file_sha256": {
+    "src/brain_rewire/lyapunov/mou_cayley_smith.py": "607d70d5b9f97e6d6ae4f1f42b2e2a7337b17a470729250aefaa01b7a36efd25",
+    "src/brain_rewire/plasticity/v5_operator.py": "b486966d0170ef7b32a678ecdb99e41b693d3e19f4282338e681b2c34075c3b4",
+    "src/brain_rewire/plasticity/v5_inversion.py": "3e9dec470a26832e81351aca64c8103c18bd1654fef85c641860a8fa65e2c237",
+    "src/brain_rewire/experiments/eval_v5.py": "b060e24699d5e9053e3eec891d261f1c05249b4b8e5425aa4a63bf7eba1e1646"
+  },
+  "prereg_operator_config": {
+    "eta": 0.28,
+    "lam_pass": 0.14,
+    "lam_active": 0.35,
+    "tau_theta": 28.0,
+    "bcm_power": 2.0,
+    "kappa": 0.22,
+    "mu": 0.18,
+    "tau_use": 1.0,
+    "dt_day": 1.0,
+    "max_substep_days": 5.0,
+    "r_min": 0.02,
+    "r_max": 2.2,
+    "g_min": 0.5,
+    "g_max": 1.8,
+    "clip_beta_r": 40.0,
+    "clip_beta_g": 80.0,
+    "active_gate_eps": 0.15,
+    "active_gate_ku": 25.0,
+    "active_gate_kr": 15.0,
+    "active_gate_dr": 0.02,
+    "hurwitz_margin": 0.05,
+    "eta_prior_std": 0.22,
+    "lam_active_prior_std": 0.3
+  },
+  "prereg_inversion_config": {
+    "tau_theta_grid": [
+      7.0,
+      14.0,
+      28.0,
+      56.0
+    ],
+    "w_max": 2.5,
+    "max_gn_iters": 4,
+    "gn_damping": 0.0001,
+    "fd_eps": 0.001,
+    "n_refine_other_tau": 5,
+    "single_baseline_alff_floor": 0.05,
+    "redistr_channel_weight": 1.0,
+    "bic_min_penalty_per_param": 9.0,
+    "bic_ebic_gamma": 0.5,
+    "delta_bic_tie": 2.0,
+    "min_pair_sep_threshold": 2.0,
+    "min_active_weight": 0.12,
+    "n_bootstrap": 1000,
+    "bootstrap_seed": 202655
+  },
+  "prereg_drives": {
+    "cast_disuse": -0.65,
+    "skill_training": 0.3,
+    "focal_rtms": 0.45
+  },
+  "v5_e0_gates_summary": {
+    "baseline_fixed_point_pass": true,
+    "adjoint_vjp_le_1e7_pass": true,
+    "hurwitz_stability_stress_pass": true,
+    "joint_t4_full_rank_all_pairs_ge_2_pass": true,
+    "all_v5_e0_gates_pass": true
+  },
+  "v5_e1_gates_summary": {
+    "joint_3_cohort_exact_recovery": "9/10",
+    "joint_3_cohort_exact_count": 9,
+    "joint_extra_fp_rule_cases": 0,
+    "cast_only_exact_recovery": "8/10",
+    "cast_only_exact_count": 8,
+    "mean_weight_mae_joint": 0.0413,
+    "null_false_alarms_total": "0/6",
+    "null_false_alarm_count": 0,
+    "bcm_tau_exact_recovery": "5/7",
+    "bcm_tau_within_octave": "6/7",
+    "gate_support_pass": true,
+    "gate_zero_false_alarms": true,
+    "gate_weight_mae_le_005": true,
+    "gate_tau_regime_pass": true,
+    "gate_pass": true
+  },
+  "v4_baselines_reused_read_only": "results/v4/e2/adapters/"
+}
